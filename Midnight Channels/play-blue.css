@@ -1,0 +1,17 @@
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX {
+  color: #fff !important;
+  background: linear-gradient(180deg, #2f7fe6, #123a9c) !important;
+  box-shadow: inset 0 0 0 1px rgba(150, 200, 255, 0.55) !important;
+}
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX:last-child:not(:first-child) {
+  background: linear-gradient(180deg, #1f57b4, #0c2870) !important;
+}
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.Focusable:focus,
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(180deg, #55b4ff, #1c5fd8) !important;
+  box-shadow: inset 0 0 0 2px #c9ecff, 0 0 18px 3px rgba(50, 120, 255, 0.9) !important;
+}
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.Focusable:focus::after {
+  background-image: linear-gradient(75deg, transparent 33%, #d5f1ff 50%, transparent 66%) !important;
+}

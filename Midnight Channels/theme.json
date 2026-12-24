@@ -1,0 +1,187 @@
+{
+  "name": "Midnight Channels",
+  "author": "krewie",
+  "version": "v1.7",
+  "target": "System-Wide",
+  "manifest_version": 8,
+  "description": "Black and blue early-2000s console look: a flowing silk wave under the stars, glowing tiles, cyan titles and yellow headings.",
+  "inject": {
+    "shared.css": [
+      "bigpicture",
+      "MainMenu",
+      "QuickAccess"
+    ],
+    "toast.css": [
+      "notificationtoasts.*",
+      "bigpicture"
+    ]
+  },
+  "patches": {
+    "Background": {
+      "type": "dropdown",
+      "default": "Wave",
+      "values": {
+        "Wave": {
+          "stars.css": [
+            "bigpicture"
+          ],
+          "wave.css": [
+            "bigpicture"
+          ],
+          "wave-moving.css": [
+            "bigpicture"
+          ]
+        },
+        "Wave (Still)": {
+          "stars.css": [
+            "bigpicture"
+          ],
+          "wave.css": [
+            "bigpicture"
+          ]
+        },
+        "Glass Panes": {
+          "stars.css": [
+            "bigpicture"
+          ],
+          "panes.css": [
+            "bigpicture"
+          ]
+        },
+        "Stars Only": {
+          "stars.css": [
+            "bigpicture"
+          ]
+        },
+        "Plain": {}
+      }
+    },
+    "Wave Height": {
+      "type": "slider",
+      "default": "6",
+      "values": {
+        "0": {
+          "--mc-wave-y": [
+            "8%",
+            "bigpicture"
+          ]
+        },
+        "1": {
+          "--mc-wave-y": [
+            "0%",
+            "bigpicture"
+          ]
+        },
+        "2": {
+          "--mc-wave-y": [
+            "-7%",
+            "bigpicture"
+          ]
+        },
+        "3": {
+          "--mc-wave-y": [
+            "-14%",
+            "bigpicture"
+          ]
+        },
+        "4": {
+          "--mc-wave-y": [
+            "-21%",
+            "bigpicture"
+          ]
+        },
+        "5": {
+          "--mc-wave-y": [
+            "-28%",
+            "bigpicture"
+          ]
+        },
+        "6": {
+          "--mc-wave-y": [
+            "-35%",
+            "bigpicture"
+          ]
+        },
+        "7": {
+          "--mc-wave-y": [
+            "-42%",
+            "bigpicture"
+          ]
+        },
+        "8": {
+          "--mc-wave-y": [
+            "-49%",
+            "bigpicture"
+          ]
+        }
+      }
+    },
+    "Button Colors": {
+      "type": "dropdown",
+      "default": "PlayStation",
+      "values": {
+        "PlayStation": {
+          "buttons-ps.css": [
+            "bigpicture"
+          ]
+        },
+        "Blue": {
+          "buttons-blue.css": [
+            "bigpicture"
+          ]
+        },
+        "White": {}
+      }
+    },
+    "Play Button": {
+      "type": "dropdown",
+      "default": "Soft Green",
+      "values": {
+        "Soft Green": {
+          "play-green.css": [
+            "bigpicture"
+          ]
+        },
+        "Blue": {
+          "play-blue.css": [
+            "bigpicture"
+          ]
+        },
+        "Steam Green": {}
+      }
+    },
+    "Font": {
+      "type": "dropdown",
+      "default": "Everywhere",
+      "values": {
+        "Headings": {
+          "font.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ],
+          "font-headings.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ]
+        },
+        "Everywhere": {
+          "font.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ],
+          "font-all.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Steam Default": {}
+      }
+    }
+  }
+}

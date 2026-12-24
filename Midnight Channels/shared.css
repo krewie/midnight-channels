@@ -1,0 +1,399 @@
+:root {
+  --mc-black: #01030b;
+  --mc-haze: 38, 78, 200;
+  --mc-line: 138, 172, 255;
+  --mc-title: #5fdcff;
+  --mc-heading: #e8e06a;
+  --mc-text: #cfeaff;
+  --mc-select: #6fb7ff;
+  --mc-select-glow: 50, 120, 255;
+  --mc-panel: #050c24;
+  --mc-focus: #1d4a8c;
+  --gpColor-Blue: var(--mc-title) !important;
+}
+
+/* Home: black sky with blue haze */
+.gamepadui_BasicHome_3LYP1.gamepadui_OpaqueBackground_b084m {
+  background: var(--mc-black);
+}
+.gamepadhome_TabbedContent_cE1Sa {
+  background: radial-gradient(ellipse 70% 240px at 50% 260px, rgba(var(--mc-haze), 0.26), transparent), var(--mc-black);
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt {
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+  background:
+    linear-gradient(to bottom, transparent 80%, var(--mc-black) 100%),
+    var(--mc-stars, linear-gradient(transparent, transparent)) center / cover no-repeat,
+    radial-gradient(ellipse 45% 70% at 4% 60%, rgba(var(--mc-haze), 0.42), transparent),
+    radial-gradient(ellipse 75% 65% at 50% 72%, rgba(var(--mc-haze), 0.6), transparent),
+    var(--mc-black);
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > * {
+  display: none;
+}
+
+/* Game tiles: thin glowing frame (Steam's own rules are strong, hence !important) */
+.appportrait_LibraryItemBox_WYgDg {
+  box-shadow:
+    0 0 0 1px rgba(var(--mc-line), 0.8),
+    0 0 8px rgba(var(--mc-line), 0.6),
+    0 0 22px rgba(var(--mc-haze), 0.6) !important;
+}
+.appportrait_LibraryItemBox_WYgDg.gpfocus,
+.appportrait_LibraryItemBox_WYgDg.Focusable:focus {
+  animation: none !important;
+  border-color: transparent !important;
+  outline: 2px solid var(--mc-select) !important;
+  outline-offset: 2px !important;
+  box-shadow:
+    0 0 14px 4px rgba(var(--mc-select-glow), 0.75),
+    0 0 44px 8px rgba(var(--mc-select-glow), 0.5) !important;
+}
+.focusring_FocusRing_1IZrQ {
+  outline-color: var(--mc-select) !important;
+  border-color: var(--mc-select) !important;
+  box-shadow: 0 0 12px rgba(var(--mc-select-glow), 0.8) !important;
+}
+
+/* Titles and headings */
+.basicgamecarousel_CarouselGameLabelWrapper_ZkD6W :not(.basicgamecarousel_SubMessage_1BtXg):not(.basicgamecarousel_SubMessage_1BtXg *) {
+  color: var(--mc-title) !important;
+  text-shadow: 0 0 9px rgba(var(--mc-line), 0.7);
+}
+.gamepadhomerecentgames_RecentGamesHeader_35iRe,
+.gamepadhomerecommended_PlayNextCarouselTitle_2r7cQ,
+.quickaccessmenu_Title_34nl5,
+.GamepadMode.friendlist .TabPanelHeader {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35) !important;
+}
+
+/* Tabs */
+.gamepadtabbedpage_Tab_3eEbS .gamepadtabbedpage_TabTitle_1nq0i {
+  color: var(--mc-text);
+}
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b {
+  background: rgba(29, 74, 140, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.6);
+}
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b .gamepadtabbedpage_TabTitle_1nq0i {
+  color: #fff;
+  text-shadow: 0 0 8px var(--mc-title);
+}
+
+/* Other pages */
+.gamepadlibrary_GamepadLibrary_ZBBhe,
+.gamepadsearch_GamepadSearch_P_AlE,
+.downloads_DownloadsPage_1bq4x,
+.allcollections_Collection_3IWn-,
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle,
+.gamepadpagedsettings_PagedSettingsDialog_PageListColumn_2EZ3o {
+  background: linear-gradient(to bottom, var(--mc-panel), var(--mc-black));
+}
+.basicappdetailssectionstyler_AppDetailsRoot_3fp5y {
+  background: var(--mc-black) !important;
+}
+
+/* STEAM menu, Quick Access, context menus */
+.mainmenu_Menu_23IDi {
+  background: radial-gradient(ellipse 120% 50% at 80% 45%, rgba(var(--mc-haze), 0.45), transparent), var(--mc-panel);
+  box-shadow: inset -1px 0 0 rgba(var(--mc-line), 0.6);
+}
+.mainmenu_Menu_23IDi .gpfocus {
+  background: var(--mc-focus) !important;
+  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px rgba(var(--mc-select-glow), 0.8);
+}
+.mainmenu_Menu_23IDi div {
+  color: var(--mc-text) !important;
+}
+.mainmenu_Menu_23IDi .gpfocus,
+.mainmenu_Menu_23IDi .gpfocus div {
+  color: #fff !important;
+}
+.quickaccessmenu_QuickAccessMenu_V0cr-,
+.quickaccessmenu_Tab_1S76C,
+.header_Header_1E_SL.header_InQuickAccess_2mRo5,
+:has(> .quickaccessmenu_Title_34nl5),
+#QuickAccess-Menu .GamepadMode.friendlist,
+#QuickAccess-Menu .GamepadMode.friendlist.gpfocuswithin {
+  background: var(--mc-panel) !important;
+}
+.quickaccessmenu_Title_34nl5 {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu {
+  background: var(--mc-focus) !important;
+}
+.quickaccessmenu_Menu_1gJzx::before {
+  background: var(--mc-panel) !important;
+}
+.gamepadcontextmenu_contextMenuItem_1sdvo {
+  background: var(--mc-panel);
+}
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r {
+  background: var(--mc-focus);
+  color: #fff;
+}
+
+/* Settings: glass panels, headings, sidebar */
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .gamepaddialog_Field_S-_La {
+  background: linear-gradient(180deg, rgba(34, 62, 140, 0.24), rgba(10, 20, 58, 0.4)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.16);
+  border-radius: 6px;
+}
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus,
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin {
+  color: #fff !important;
+  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+  box-shadow: inset 3px 0 0 var(--mc-select), inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+}
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogHeader,
+.gamepadpagedsettings_PagedSettingsDialog_Title_1Px9u {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogControlsSectionHeader {
+  color: var(--mc-title) !important;
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB {
+  color: #fff !important;
+  background: linear-gradient(90deg, var(--mc-focus), rgba(29, 74, 140, 0)) !important;
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(90deg, #2a6fd0, rgba(29, 74, 140, 0.15)) !important;
+}
+
+/* Download progress bars */
+.downloads_ProgressBar_1vMU1 {
+  background: #010208 !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+}
+.downloads_ProgressBar_1vMU1 > div {
+  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+}
+
+/* Game page: glass boxes, headings, square buttons */
+.appactivityday_Event_UVeN0,
+.appdetailssection_AppDetailsSectionContainer_31ptF.appdetailssection_RightColumnSection_3KfxI,
+.posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2,
+.appdetailsactivitysection_NoActivity_2-kDc,
+.appdetailscommunityfeed_CommunityItem_3QS6O,
+.appdetailsprimarylinkssection_Anchor_DY4_w,
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei {
+  background: linear-gradient(180deg, rgba(34, 62, 140, 0.3), rgba(10, 20, 58, 0.5)) !important;
+  border-color: transparent !important;
+  border-image: none !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24) !important;
+}
+.appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq,
+.appactivityday_Event_UVeN0 .appactivityday_EventBody_NEMXh {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_EventBody_NEMXh.gpfocus,
+.posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2:focus,
+.appdetailsprimarylinkssection_Anchor_DY4_w.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+}
+.appdetailssectionheader_LabelText_3i0ko {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+.appactivityday_AppActivityDate_19LfM,
+.appdetailsfriendssection_FriendsSectionSubHeading_30EfX {
+  color: var(--mc-title) !important;
+}
+.appdetailsplaysection_MenuButton_3qDWQ {
+  color: var(--mc-text) !important;
+  background: linear-gradient(180deg, rgba(40, 72, 160, 0.42), rgba(8, 16, 48, 0.75)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
+}
+.appdetailsplaysection_MenuButton_3qDWQ.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
+  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+}
+.appdetailsplaysection_MenuButton_3qDWQ svg {
+  color: inherit !important;
+}
+
+/* Header, tab bar and footer: navy instead of blurred grey */
+.header_Header_1E_SL::before,
+.gamepadtabbedpage_TabHeaderRowWrapper_2Jobs::before,
+.footer_BasicFooter_3T1iF,
+#Footer {
+  background: rgba(3, 8, 28, 0.96) !important;
+}
+
+/* Button hints (A, B, STEAM, L1, R1) */
+#Footer {
+  color: var(--mc-text);
+}
+.actionbuttonlegenditem_ActionButtonLabel_31Jnn {
+  color: var(--mc-text) !important;
+}
+
+/* What's New, Friends and Recommended tabs */
+.gamepadhomewhatsnew_EventInfo_6TGe7,
+.recentlycompleted_RecentlyCompletedItem_3OC7i,
+.gamepadhomefriends_FavoriteFriend_3SLpz,
+.gamepadhomefriends_GoToFriends_MVc_6,
+.gamepadhomefriends_InGameGame_KLo2n {
+  background: linear-gradient(180deg, rgba(34, 62, 140, 0.34), rgba(10, 20, 58, 0.6)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24);
+}
+.recentlycompleted_BottomSection_3LyF6 {
+  background: rgba(4, 10, 34, 0.55) !important;
+}
+.gpfocus .gamepadhomewhatsnew_EventInfo_6TGe7,
+.recentlycompleted_RecentlyCompletedItem_3OC7i.gpfocus,
+.gpfocus .recentlycompleted_RecentlyCompletedItem_3OC7i,
+.gamepadhomefriends_FavoriteFriend_3SLpz.gpfocus,
+.gamepadhomefriends_GoToFriends_MVc_6.gpfocus,
+.gamepadhomefriends_InGameGame_KLo2n.gpfocus {
+  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+}
+.marketingmessages_Header_1QCdV,
+.homestorecarousel_Header_xpRXv,
+.recentlycompleted_Header_NhBU2,
+.gamepadhomefriends_FriendsHeader_1Ejje {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+.localdateandtime_RightSideTitles_3sPON,
+.localdateandtime_ShortDateAndTime_4K3Bl {
+  color: var(--mc-title) !important;
+}
+
+/* Achievements and trading cards */
+.appdetailssection_Highlight_38t1m {
+  background: linear-gradient(90deg, rgba(38, 78, 178, 0.55), rgba(16, 34, 92, 0.5)) !important;
+}
+.appdetailsachievementssection_AchievementCarouselItem_mbFSn.appdetailsachievementssection_Detailed_3KGi6 {
+  background: rgba(32, 68, 160, 0.42) !important;
+}
+.appdetailsachievementssection_AchievementProgressContainer_3ns91 {
+  background: #010208 !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+}
+.appdetailsachievementssection_AchievementProgressContainer_3ns91 .appdetailsachievementssection_AchievementProgress_3Rm36 {
+  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+}
+
+/* Small pill buttons and the news reader */
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA,
+.discussionwidget_VoteContainer_1uhQY,
+.discussionwidget_DiscussContainer_3tXYJ,
+.discussionwidget_ShareContainer_cLK_F,
+.partnereventshared_Button_3P0Tm {
+  color: var(--mc-text) !important;
+  background: linear-gradient(180deg, rgba(40, 72, 160, 0.6), rgba(8, 16, 48, 0.85)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+}
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA.gpfocus,
+.partnereventshared_Button_3P0Tm.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
+  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+}
+.gpfocus .basicpartnereventspage_BasicPartnerEvent_2yuwU {
+  border-color: var(--mc-select) !important;
+  outline-color: var(--mc-select) !important;
+  box-shadow: 0 0 24px 4px rgba(var(--mc-select-glow), 0.6) !important;
+}
+
+/* News reader: navy panel, banner blur darkened behind the text */
+.basicpartnereventspage_BasicPartnerEvent_2yuwU {
+  background: linear-gradient(180deg, #0c1a4a, #050c24) !important;
+}
+.basicpartnereventspage_BasicPartnerEvent_2yuwU .DCoTBaIhgjA-,
+.basicpartnereventspage_BasicPartnerEvent_2yuwU .Dw62Gq5AJZE- {
+  background: linear-gradient(180deg, rgba(10, 24, 72, 0.78), rgba(5, 12, 38, 0.86)) !important;
+  backdrop-filter: blur(32px) brightness(0.45) !important;
+}
+.basicpartnereventspage_BasicPartnerEvent_2yuwU .V-UPj6R9FQU- {
+  opacity: 0.12 !important;
+}
+
+/* One box per update post, not a box inside a box */
+.appactivityday_Event_UVeN0 .appactivityday_Event_UVeN0,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeUpdate_39Zk3,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeImage_Container_Libri,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventMediumImage_By7D9,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventTextOnly_3QRf- {
+  background: transparent !important;
+  border-color: transparent !important;
+  border-image: none !important;
+  box-shadow: none !important;
+}
+.appactivityday_Event_UVeN0.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_Event_UVeN0.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeUpdate_39Zk3.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeImage_Container_Libri.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventMediumImage_By7D9.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventTextOnly_3QRf-.gpfocus,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_Event_UVeN0,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventLargeUpdate_39Zk3,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventLargeImage_Container_Libri,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventMediumImage_By7D9,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventTextOnly_3QRf- {
+  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+}
+
+/* Sliders: dark slot, light running from deep blue to cyan */
+.gamepadslider_SliderTrack_Mq25N {
+  background: #010208 !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+}
+.gamepadslider_SliderTrack_Mq25N::before {
+  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+}
+.gamepadslider_SliderHandle_2yVKj {
+  scale: 0.72;
+  background: radial-gradient(circle, #ffffff 25%, #b9ecff 70%, #6fd2ff) !important;
+  box-shadow: 0 0 10px 2px rgba(80, 190, 255, 0.8) !important;
+}
+.gpfocus .gamepadslider_SliderHandle_2yVKj {
+  scale: 0.92;
+  box-shadow: 0 0 18px 5px rgba(80, 190, 255, 0.95) !important;
+}
+
+/* Toggles */
+.gamepaddialog_ToggleRail_2JtC3 {
+  background: #010208 !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.35);
+}
+.gamepaddialog_ToggleRail_2JtC3::before {
+  background: linear-gradient(90deg, #0a35c8, #2f9dff 60%, #6fe6ff) !important;
+}
+
+/* Buttons: navy glass, lit when selected */
+.gamepaddialog_Button_1kn70.DialogButton:not(.BarButton) {
+  color: var(--mc-text) !important;
+  background: linear-gradient(180deg, rgba(40, 72, 160, 0.42), rgba(8, 16, 48, 0.75)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
+}
+.gamepaddialog_Button_1kn70.DialogButton.Primary {
+  color: #fff !important;
+  background: linear-gradient(180deg, #2a6fe0, #123a9c) !important;
+}
+.gamepaddialog_Button_1kn70.DialogButton.gpfocus:not(.BarButton):not(.Destructive) {
+  color: #fff !important;
+  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
+  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  text-shadow: 0 0 8px rgba(190, 235, 255, 0.8);
+}
+.gamepaddialog_Button_1kn70.DialogButton.gpfocus.Destructive {
+  color: #fff !important;
+  background: linear-gradient(180deg, #e0452a, #96200f) !important;
+}
+.gamepaddialog_Button_1kn70.DialogButton.Disabled,
+.gamepaddialog_Button_1kn70.DialogButton[disabled] {
+  opacity: 0.5;
+}

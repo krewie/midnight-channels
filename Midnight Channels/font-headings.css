@@ -1,0 +1,13 @@
+:root { --mc-font: "MC Oxanium", "Motiva Sans", sans-serif; }
+.basicgamecarousel_CarouselGameLabelWrapper_ZkD6W *,
+.gamepadhomerecentgames_RecentGamesHeader_35iRe,
+.gamepadhomerecommended_PlayNextCarouselTitle_2r7cQ,
+.gamepadtabbedpage_TabTitle_1nq0i,
+.quickaccessmenu_Title_34nl5,
+.GamepadMode.friendlist .TabPanelHeader,
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogHeader,
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogControlsSectionHeader,
+.gamepadpagedsettings_PagedSettingsDialog_Title_1Px9u,
+.mainmenu_Menu_23IDi * {
+  font-family: var(--mc-font) !important;
+}

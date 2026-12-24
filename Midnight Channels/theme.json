@@ -1,10 +1,10 @@
 {
   "name": "Midnight Channels",
   "author": "krewie",
-  "version": "v1.8.1",
+  "version": "v1.9.5",
   "target": "System-Wide",
   "manifest_version": 8,
-  "description": "Black and blue early-2000s console look: a flowing silk wave under the stars, glowing tiles, cyan titles and yellow headings.",
+  "description": "Black and blue early-2000s console look: a silk veil or glass cubes under drifting stars, glowing tiles, and twelve colors to choose from.",
   "inject": {
     "shared.css": [
       "bigpicture",
@@ -17,6 +17,101 @@
     ]
   },
   "patches": {
+    "Color": {
+      "type": "dropdown",
+      "default": "Midnight",
+      "values": {
+        "Midnight": {},
+        "Frost": {
+          "colors/frost.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Lagoon": {
+          "colors/lagoon.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Emerald": {
+          "colors/emerald.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Aurora": {
+          "colors/aurora.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Amber": {
+          "colors/amber.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Sunset": {
+          "colors/sunset.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Ember": {
+          "colors/ember.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Rose": {
+          "colors/rose.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Blossom": {
+          "colors/blossom.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Violet": {
+          "colors/violet.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Smoke": {
+          "colors/smoke.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        }
+      }
+    },
     "Background": {
       "type": "dropdown",
       "default": "Silk Veil",
@@ -31,6 +126,30 @@
         },
         "Silk Veil (Still)": {
           "wave-veil.css": [
+            "bigpicture"
+          ]
+        },
+        "Glass Cubes": {
+          "cubes.css": [
+            "bigpicture"
+          ],
+          "cubes-moving.css": [
+            "bigpicture"
+          ]
+        },
+        "Glass Cubes (Still)": {
+          "cubes-still.css": [
+            "bigpicture"
+          ]
+        },
+        "Cubes and Veil": {
+          "wave-veil.css": [
+            "bigpicture"
+          ],
+          "wave-veil-moving.css": [
+            "bigpicture"
+          ],
+          "cubes-veil.css": [
             "bigpicture"
           ]
         },

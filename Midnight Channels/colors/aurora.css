@@ -1,0 +1,10 @@
+/* Aurora */
+:root {
+  --mc-h: -82 !important;
+  --mc-s: 0.62 !important;
+  --mc-haze: 69, 169, 108 !important;
+  --mc-line: 160, 233, 185 !important;
+  --mc-select-glow: 89, 216, 126 !important;
+  --mc-tint: hue-rotate(288deg) saturate(0.6) brightness(1.15) !important;
+  --mc-glyph: brightness(0.499) sepia(1) saturate(1.619) hue-rotate(79.0deg) brightness(1.289) drop-shadow(0 0 5px rgba(134, 224, 150, 0.55)) !important;
+}

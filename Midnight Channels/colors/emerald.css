@@ -1,0 +1,10 @@
+/* Emerald */
+:root {
+  --mc-h: -58 !important;
+  --mc-s: 0.75 !important;
+  --mc-haze: 58, 180, 154 !important;
+  --mc-line: 153, 240, 218 !important;
+  --mc-select-glow: 76, 229, 182 !important;
+  --mc-tint: hue-rotate(318deg) saturate(0.6) brightness(1.15) !important;
+  --mc-glyph: brightness(0.785) sepia(1) saturate(2.229) hue-rotate(86.4deg) brightness(0.890) drop-shadow(0 0 5px rgba(111, 227, 187, 0.55)) !important;
+}

@@ -1,0 +1,10 @@
+/* Blossom */
+:root {
+  --mc-h: 92 !important;
+  --mc-s: 0.62 !important;
+  --mc-haze: 169, 69, 140 !important;
+  --mc-line: 233, 160, 215 !important;
+  --mc-select-glow: 216, 89, 192 !important;
+  --mc-tint: hue-rotate(78deg) saturate(0.8) brightness(1) !important;
+  --mc-glyph: brightness(0.655) sepia(1) saturate(2.298) hue-rotate(277.8deg) brightness(0.933) drop-shadow(0 0 5px rgba(238, 155, 224, 0.55)) !important;
+}

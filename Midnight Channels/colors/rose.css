@@ -1,0 +1,10 @@
+/* Rose */
+:root {
+  --mc-h: 112 !important;
+  --mc-s: 0.8 !important;
+  --mc-haze: 184, 54, 103 !important;
+  --mc-line: 243, 150, 189 !important;
+  --mc-select-glow: 234, 71, 148 !important;
+  --mc-tint: hue-rotate(99deg) saturate(0.8) brightness(1) !important;
+  --mc-glyph: brightness(0.514) sepia(1) saturate(2.240) hue-rotate(286.2deg) brightness(1.053) drop-shadow(0 0 5px rgba(255, 138, 184, 0.55)) !important;
+}

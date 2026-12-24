@@ -1,0 +1,16 @@
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::before {
+  will-change: transform;
+  animation: mc-cubes-back 31s ease-in-out infinite alternate;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::after {
+  will-change: transform;
+  animation: mc-cubes-front 23s ease-in-out infinite alternate;
+}
+@keyframes mc-cubes-back {
+  from { transform: translate(-16px, 9px); }
+  to { transform: translate(18px, -8px); }
+}
+@keyframes mc-cubes-front {
+  from { transform: translate(14px, -7px); }
+  to { transform: translate(-20px, 10px); }
+}

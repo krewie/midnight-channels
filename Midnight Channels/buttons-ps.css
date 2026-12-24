@@ -1,7 +1,7 @@
 #Footer img,
 #Footer svg,
 .gamepadtabbedpage_Glyphs_N-f57 img {
-  filter: brightness(0.447) sepia(1) saturate(6.673) hue-rotate(195.3deg) brightness(1.270) drop-shadow(0 0 5px rgba(80, 160, 255, 0.55)) !important;
+  filter: var(--mc-glyph, brightness(0.447) sepia(1) saturate(6.673) hue-rotate(195.3deg) brightness(1.270) drop-shadow(0 0 5px rgba(80, 160, 255, 0.55))) !important;
 }
 #Footer img[src*="button_a"] {
   filter: brightness(0.293) sepia(1) saturate(3.545) hue-rotate(193.1deg) brightness(1.851) drop-shadow(0 0 5px rgba(110, 140, 255, 0.7)) !important;

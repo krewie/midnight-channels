@@ -1,0 +1,11 @@
+/* Violet */
+:root {
+  --mc-h: 48 !important;
+  --mc-s: 0.85 !important;
+  --mc-haze: 126, 50, 188 !important;
+  --mc-line: 197, 147, 246 !important;
+  --mc-select-glow: 145, 65, 240 !important;
+  --mc-tint: hue-rotate(39deg) saturate(0.8) brightness(1) !important;
+  --mc-glyph: brightness(0.316) sepia(1) saturate(2.163) hue-rotate(212.2deg) brightness(1.782) drop-shadow(0 0 5px rgba(185, 162, 255, 0.55)) !important;
+  --mc-title: #bfa8ff !important;
+}

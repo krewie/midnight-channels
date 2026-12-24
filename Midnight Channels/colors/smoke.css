@@ -1,0 +1,10 @@
+/* Smoke */
+:root {
+  --mc-h: 0 !important;
+  --mc-s: 0.2 !important;
+  --mc-haze: 103, 111, 135 !important;
+  --mc-line: 185, 192, 208 !important;
+  --mc-select-glow: 132, 146, 173 !important;
+  --mc-tint: hue-rotate(39deg) saturate(0.4) brightness(1) !important;
+  --mc-glyph: brightness(0.547) sepia(1) saturate(0.285) hue-rotate(182.7deg) brightness(1.182) drop-shadow(0 0 5px rgba(195, 201, 214, 0.55)) !important;
+}

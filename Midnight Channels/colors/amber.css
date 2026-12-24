@@ -1,0 +1,13 @@
+/* Amber */
+:root {
+  --mc-h: 177 !important;
+  --mc-s: 0.8 !important;
+  --mc-haze: 184, 145, 54 !important;
+  --mc-line: 243, 211, 150 !important;
+  --mc-select-glow: 234, 170, 71 !important;
+  --mc-tint: hue-rotate(177deg) saturate(0.6) brightness(1.3) !important;
+  --mc-glyph: brightness(0.606) sepia(1) saturate(8.150) hue-rotate(326.9deg) brightness(1.506) drop-shadow(0 0 5px rgba(255, 211, 107, 0.55)) !important;
+  --mc-title: #ffd873 !important;
+  --mc-heading: #fff3cf !important;
+  --mc-cloud: -10 !important;
+}

@@ -1,14 +1,14 @@
 :root {
-  --mc-black: #01030b;
+  --mc-black: hsl(calc(228 + var(--mc-h, 0)) calc(83% * var(--mc-s, 1)) 2.4%);
   --mc-haze: 38, 78, 200;
   --mc-line: 138, 172, 255;
-  --mc-title: #5fdcff;
+  --mc-title: hsl(calc(193 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 68.6%);
   --mc-heading: #e8e06a;
-  --mc-text: #cfeaff;
-  --mc-select: #6fb7ff;
+  --mc-text: hsl(calc(206 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 90.6%);
+  --mc-select: hsl(calc(210 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%);
   --mc-select-glow: 50, 120, 255;
-  --mc-panel: #050c24;
-  --mc-focus: #1d4a8c;
+  --mc-panel: hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%);
+  --mc-focus: hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1%);
   --gpColor-Blue: var(--mc-title) !important;
 }
 
@@ -75,7 +75,7 @@
   color: var(--mc-text);
 }
 .gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b {
-  background: rgba(29, 74, 140, 0.6);
+  background: hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1% / 0.6);
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.6);
 }
 .gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b .gamepadtabbedpage_TabTitle_1nq0i {
@@ -140,14 +140,14 @@
 
 /* Settings: glass panels, headings, sidebar */
 .gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .gamepaddialog_Field_S-_La {
-  background: linear-gradient(180deg, rgba(34, 62, 140, 0.24), rgba(10, 20, 58, 0.4)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.4)) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.16);
   border-radius: 6px;
 }
 .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus,
 .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin {
   color: #fff !important;
-  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
   box-shadow: inset 3px 0 0 var(--mc-select), inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
 }
 .gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogHeader,
@@ -160,20 +160,20 @@
 }
 .gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB {
   color: #fff !important;
-  background: linear-gradient(90deg, var(--mc-focus), rgba(29, 74, 140, 0)) !important;
+  background: linear-gradient(90deg, var(--mc-focus), hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1% / 0)) !important;
 }
 .gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gpfocus {
   color: #fff !important;
-  background: linear-gradient(90deg, #2a6fd0, rgba(29, 74, 140, 0.15)) !important;
+  background: linear-gradient(90deg, hsl(calc(215 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 49.0%), hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1% / 0.15)) !important;
 }
 
 /* Download progress bars */
 .downloads_ProgressBar_1vMU1 {
-  background: #010208 !important;
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
 }
 .downloads_ProgressBar_1vMU1 > div {
-  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+  background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
 }
 
 /* Game page: glass boxes, headings, square buttons */
@@ -184,7 +184,7 @@
 .appdetailscommunityfeed_CommunityItem_3QS6O,
 .appdetailsprimarylinkssection_Anchor_DY4_w,
 .appdetailsgameinfopanel_DeckVerifiedInfo_IIJei {
-  background: linear-gradient(180deg, rgba(34, 62, 140, 0.3), rgba(10, 20, 58, 0.5)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.3), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.5)) !important;
   border-color: transparent !important;
   border-image: none !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24) !important;
@@ -199,7 +199,7 @@
 .posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2:focus,
 .appdetailsprimarylinkssection_Anchor_DY4_w.gpfocus {
   color: #fff !important;
-  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
 }
 .appdetailssectionheader_LabelText_3i0ko {
   color: var(--mc-heading) !important;
@@ -211,13 +211,13 @@
 }
 .appdetailsplaysection_MenuButton_3qDWQ {
   color: var(--mc-text) !important;
-  background: linear-gradient(180deg, rgba(40, 72, 160, 0.42), rgba(8, 16, 48, 0.75)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
 }
 .appdetailsplaysection_MenuButton_3qDWQ.gpfocus {
   color: #fff !important;
-  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
-  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
 }
 .appdetailsplaysection_MenuButton_3qDWQ svg {
   color: inherit !important;
@@ -228,7 +228,7 @@
 .gamepadtabbedpage_TabHeaderRowWrapper_2Jobs::before,
 .footer_BasicFooter_3T1iF,
 #Footer {
-  background: rgba(3, 8, 28, 0.96) !important;
+  background: hsl(calc(228 + var(--mc-h, 0)) calc(81% * var(--mc-s, 1)) 6.1% / 0.96) !important;
 }
 
 /* Button hints (A, B, STEAM, L1, R1) */
@@ -245,11 +245,11 @@
 .gamepadhomefriends_FavoriteFriend_3SLpz,
 .gamepadhomefriends_GoToFriends_MVc_6,
 .gamepadhomefriends_InGameGame_KLo2n {
-  background: linear-gradient(180deg, rgba(34, 62, 140, 0.34), rgba(10, 20, 58, 0.6)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.34), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.6)) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24);
 }
 .recentlycompleted_BottomSection_3LyF6 {
-  background: rgba(4, 10, 34, 0.55) !important;
+  background: hsl(calc(228 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 7.5% / 0.55) !important;
 }
 .gpfocus .gamepadhomewhatsnew_EventInfo_6TGe7,
 .recentlycompleted_RecentlyCompletedItem_3OC7i.gpfocus,
@@ -257,7 +257,7 @@
 .gamepadhomefriends_FavoriteFriend_3SLpz.gpfocus,
 .gamepadhomefriends_GoToFriends_MVc_6.gpfocus,
 .gamepadhomefriends_InGameGame_KLo2n.gpfocus {
-  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
 }
 .marketingmessages_Header_1QCdV,
 .homestorecarousel_Header_xpRXv,
@@ -273,17 +273,17 @@
 
 /* Achievements and trading cards */
 .appdetailssection_Highlight_38t1m {
-  background: linear-gradient(90deg, rgba(38, 78, 178, 0.55), rgba(16, 34, 92, 0.5)) !important;
+  background: linear-gradient(90deg, hsl(calc(223 + var(--mc-h, 0)) calc(65% * var(--mc-s, 1)) 42.4% / 0.55), hsl(calc(226 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 21.2% / 0.5)) !important;
 }
 .appdetailsachievementssection_AchievementCarouselItem_mbFSn.appdetailsachievementssection_Detailed_3KGi6 {
-  background: rgba(32, 68, 160, 0.42) !important;
+  background: hsl(calc(223 + var(--mc-h, 0)) calc(67% * var(--mc-s, 1)) 37.6% / 0.42) !important;
 }
 .appdetailsachievementssection_AchievementProgressContainer_3ns91 {
-  background: #010208 !important;
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
 }
 .appdetailsachievementssection_AchievementProgressContainer_3ns91 .appdetailsachievementssection_AchievementProgress_3Rm36 {
-  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+  background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
 }
 
 /* Pop-ups and confirmation boxes */
@@ -292,13 +292,90 @@
 ._6-97Z--OlVs-,
 .wAK96UVHQ2Q-,
 .JrVBIXOJ-Cs- {
-  background: radial-gradient(ellipse 90% 80% at 50% 0, rgba(40, 84, 200, 0.42), transparent), linear-gradient(180deg, #0a1642, #050c24) !important;
+  background: radial-gradient(ellipse 90% 80% at 50% 0, hsl(calc(223 + var(--mc-h, 0)) calc(67% * var(--mc-s, 1)) 47.1% / 0.42), transparent), linear-gradient(180deg, hsl(calc(227 + var(--mc-h, 0)) calc(74% * var(--mc-s, 1)) 14.9%), hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%)) !important;
   border-color: rgba(var(--mc-line), 0.55) !important;
   box-shadow: 0 0 44px rgba(var(--mc-select-glow), 0.35), inset 0 0 18px rgba(var(--mc-haze), 0.25) !important;
 }
 .gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk .DialogHeader {
   color: var(--mc-heading) !important;
   text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+
+/* STEAM menu while a game is running */
+.mainmenuapprunning_MainMenuAppRunning_1wiEs {
+  background: hsl(calc(228 + var(--mc-h, 0)) calc(81% * var(--mc-s, 1)) 6.1% / 0.96) !important;
+}
+.mainmenuapprunning_NavigationColumn_27FEg,
+.MpPJsmTR8Mc-,
+.cTzdmBsj0u8- {
+  background: radial-gradient(ellipse 120% 50% at 80% 45%, rgba(var(--mc-haze), 0.45), transparent), var(--mc-panel) !important;
+  border-image: none !important;
+  border-color: rgba(var(--mc-line), 0.45) !important;
+}
+._0yCNN1EddGM- {
+  --menu-background: hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%) !important;
+}
+.mainmenuapprunning_NavigationColumn_27FEg::before {
+  opacity: 0.2 !important;
+}
+.mainmenuapprunning_AppColumn_3FAI9,
+.mainmenuapprunning_AppColumn_3FAI9.mainmenuapprunning_FocusedColumn_lz9Db {
+  background: linear-gradient(180deg, hsl(calc(227 + var(--mc-h, 0)) calc(73% * var(--mc-s, 1)) 14.5%), hsl(calc(227 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 7.1%)) !important;
+}
+.mainmenuapprunning_NavigationMenuItem_1G0K4 {
+  color: var(--mc-text) !important;
+}
+.mainmenuapprunning_NavigationMenuItem_1G0K4.gpfocus {
+  color: #fff !important;
+  background: var(--mc-focus) !important;
+  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px rgba(var(--mc-select-glow), 0.8);
+}
+
+/* Controller settings, in the game panel and on their own pages */
+.controllerconfiguratorsummary_ControllerConfiguratorSummary_3TvBV {
+  background: transparent !important;
+}
+.controllerconfigurator_ControllerConfiguratorMain_APY6j,
+.controllerconfigurator_interstitial_ConfiguratorInterstitialContainer_3FS5u {
+  background: linear-gradient(180deg, var(--mc-panel), var(--mc-black)) !important;
+}
+.controllerconfigurator_TopSection_20sN9,
+.controllerconfigurator_BottomSection_3RsRf {
+  background: transparent !important;
+}
+.controllerconfigurator_CommunityConfigsCallout_1xfC8,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_AchievementListItemBase_2Kmn7,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_GlobalAchievementListItem_316Uo,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementsheader_StatsBlock__gDkI,
+.overlayguides_GuideListItemBase_1etIu {
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.34), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.6)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.22);
+}
+.controllerconfiguratorsummary_ConfigButton_1T2Rs,
+.controllerconfigurator_CurrentConfigurationButton_3lO3w,
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN {
+  color: var(--mc-text) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
+  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+}
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG {
+  background: linear-gradient(180deg, hsl(calc(222 + var(--mc-h, 0)) calc(64% * var(--mc-s, 1)) 50.6% / 0.7), hsl(calc(225 + var(--mc-h, 0)) calc(74% * var(--mc-s, 1)) 27.1% / 0.8)) !important;
+}
+.controllerconfiguratorsummary_ConfigButton_1T2Rs.gpfocus,
+.controllerconfiguratorsummary_DirectAccessButton_QAVEl.gpfocus,
+.controllerconfigurator_CurrentConfigurationButton_3lO3w.gpfocus,
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.gpfocus,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_AchievementListItemBase_2Kmn7.gpfocus,
+.overlayguides_GuideListItemBase_1etIu.gpfocus {
+  color: #fff !important;
+  background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+}
+.controllerconfiguratorsummary_TitleLabel_3ViNI,
+.controllerconfiguratorsummary_Title_12Taa,
+.controllerconfigurator_TopSectionHeader_1a_D6,
+.controllerconfigurator_QuickSettingsHeader_3gVR5 {
+  color: var(--mc-heading) !important;
 }
 
 /* Small pill buttons and the news reader */
@@ -308,14 +385,14 @@
 .discussionwidget_ShareContainer_cLK_F,
 .partnereventshared_Button_3P0Tm {
   color: var(--mc-text) !important;
-  background: linear-gradient(180deg, rgba(40, 72, 160, 0.6), rgba(8, 16, 48, 0.85)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.6), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.85)) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
 }
 .appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA.gpfocus,
 .partnereventshared_Button_3P0Tm.gpfocus {
   color: #fff !important;
-  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
-  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
 }
 .gpfocus .basicpartnereventspage_BasicPartnerEvent_2yuwU {
   border-color: var(--mc-select) !important;
@@ -325,11 +402,11 @@
 
 /* News reader: navy panel, banner blur darkened behind the text */
 .basicpartnereventspage_BasicPartnerEvent_2yuwU {
-  background: linear-gradient(180deg, #0c1a4a, #050c24) !important;
+  background: linear-gradient(180deg, hsl(calc(226 + var(--mc-h, 0)) calc(72% * var(--mc-s, 1)) 16.9%), hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%)) !important;
 }
 .basicpartnereventspage_BasicPartnerEvent_2yuwU .DCoTBaIhgjA-,
 .basicpartnereventspage_BasicPartnerEvent_2yuwU .Dw62Gq5AJZE- {
-  background: linear-gradient(180deg, rgba(10, 24, 72, 0.78), rgba(5, 12, 38, 0.86)) !important;
+  background: linear-gradient(180deg, hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 16.1% / 0.78), hsl(calc(227 + var(--mc-h, 0)) calc(77% * var(--mc-s, 1)) 8.4% / 0.86)) !important;
   backdrop-filter: blur(32px) brightness(0.45) !important;
 }
 .basicpartnereventspage_BasicPartnerEvent_2yuwU .V-UPj6R9FQU- {
@@ -358,51 +435,51 @@
 .appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventLargeImage_Container_Libri,
 .appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventMediumImage_By7D9,
 .appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventTextOnly_3QRf- {
-  background: linear-gradient(90deg, rgba(40, 104, 214, 0.6), rgba(24, 58, 140, 0.42)) !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
 }
 
 /* Sliders: dark slot, light running from deep blue to cyan */
 .gamepadslider_SliderTrack_Mq25N {
-  background: #010208 !important;
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
 }
 .gamepadslider_SliderTrack_Mq25N::before {
-  background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
+  background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
 }
 .gamepadslider_SliderHandle_2yVKj {
   scale: 0.72;
-  background: radial-gradient(circle, #ffffff 25%, #b9ecff 70%, #6fd2ff) !important;
-  box-shadow: 0 0 10px 2px rgba(80, 190, 255, 0.8) !important;
+  background: radial-gradient(circle, #ffffff 25%, hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 86.3%) 70%, hsl(calc(199 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
+  box-shadow: 0 0 10px 2px hsl(calc(202 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 65.7% / 0.8) !important;
 }
 .gpfocus .gamepadslider_SliderHandle_2yVKj {
   scale: 0.92;
-  box-shadow: 0 0 18px 5px rgba(80, 190, 255, 0.95) !important;
+  box-shadow: 0 0 18px 5px hsl(calc(202 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 65.7% / 0.95) !important;
 }
 
 /* Toggles */
 .gamepaddialog_ToggleRail_2JtC3 {
-  background: #010208 !important;
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.35);
 }
 .gamepaddialog_ToggleRail_2JtC3::before {
-  background: linear-gradient(90deg, #0a35c8, #2f9dff 60%, #6fe6ff) !important;
+  background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 59.2%) 60%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
 }
 
 /* Buttons: navy glass, lit when selected */
 .gamepaddialog_Button_1kn70.DialogButton:not(.BarButton) {
   color: var(--mc-text) !important;
-  background: linear-gradient(180deg, rgba(40, 72, 160, 0.42), rgba(8, 16, 48, 0.75)) !important;
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
   box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
 }
 .gamepaddialog_Button_1kn70.DialogButton.Primary {
   color: #fff !important;
-  background: linear-gradient(180deg, #2a6fe0, #123a9c) !important;
+  background: linear-gradient(180deg, hsl(calc(217 + var(--mc-h, 0)) calc(75% * var(--mc-s, 1)) 52.2%), hsl(calc(223 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 34.1%)) !important;
 }
 .gamepaddialog_Button_1kn70.DialogButton.gpfocus:not(.BarButton):not(.Destructive) {
   color: #fff !important;
-  background: linear-gradient(180deg, #2f7fe6, #163f9f) !important;
-  box-shadow: inset 0 0 0 2px #a5dcff, 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
-  text-shadow: 0 0 8px rgba(190, 235, 255, 0.8);
+  background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  text-shadow: 0 0 8px hsl(calc(198 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 87.3% / 0.8);
 }
 .gamepaddialog_Button_1kn70.DialogButton.gpfocus.Destructive {
   color: #fff !important;
@@ -411,4 +488,34 @@
 .gamepaddialog_Button_1kn70.DialogButton.Disabled,
 .gamepaddialog_Button_1kn70.DialogButton[disabled] {
   opacity: 0.5;
+}
+
+/* Waves and cubes follow the chosen color */
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::before,
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::after {
+  filter: var(--mc-tint, none);
+}
+
+/* Play and Install buttons: outline and glow follow the rounding, also with the Round theme */
+.appactionbutton_PlayButtonContainer_1FnJ6,
+.basicappdetailssectionstyler_AppActionButton_QsZdW.appactionbutton_PlayButtonContainer_1FnJ6 {
+  overflow: visible !important;
+}
+.BasicUI .appactionbutton_ButtonChild_2AzIX {
+  border-radius: var(--round-radius-size, 2px) !important;
+}
+.BasicUI .appactionbutton_ButtonChild_2AzIX:first-child:not(:last-child) {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+.BasicUI .appactionbutton_ButtonChild_2AzIX:last-child:not(:first-child) {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+.BasicUI .appactionbutton_ButtonChild_2AzIX.Focusable:focus {
+  position: relative;
+  z-index: 2;
+}
+.BasicUI .appactionbutton_ButtonChild_2AzIX.Focusable:focus::after {
+  border-radius: inherit !important;
 }

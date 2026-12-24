@@ -1,0 +1,12 @@
+/* Ember */
+:root {
+  --mc-h: 142 !important;
+  --mc-s: 0.85 !important;
+  --mc-haze: 188, 67, 50 !important;
+  --mc-line: 246, 154, 147 !important;
+  --mc-select-glow: 240, 70, 65 !important;
+  --mc-tint: hue-rotate(138deg) saturate(0.8) brightness(1) !important;
+  --mc-glyph: brightness(0.389) sepia(1) saturate(5.830) hue-rotate(321.0deg) brightness(1.628) drop-shadow(0 0 5px rgba(255, 143, 122, 0.55)) !important;
+  --mc-title: #ffa08c !important;
+  --mc-cloud: -6 !important;
+}

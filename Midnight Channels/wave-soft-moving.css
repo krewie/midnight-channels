@@ -1,0 +1,24 @@
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::before {
+  will-change: transform;
+  animation: mc-soft-back 88s linear infinite, mc-soft-swell-b 17s ease-in-out infinite alternate;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::after {
+  will-change: transform;
+  animation: mc-soft-front 58s linear infinite, mc-soft-swell-a 13s ease-in-out infinite alternate;
+}
+@keyframes mc-soft-front {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes mc-soft-back {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@keyframes mc-soft-swell-a {
+  from { scale: 1 0.86; translate: 0 26px; }
+  to { scale: 1 1.12; translate: 0 -22px; }
+}
+@keyframes mc-soft-swell-b {
+  from { scale: 1 1.1; translate: 0 -18px; }
+  to { scale: 1 0.88; translate: 0 20px; }
+}

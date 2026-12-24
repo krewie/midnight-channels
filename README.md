@@ -1,15 +1,15 @@
 # Midnight Channels
 
-A dreamy black-and-blue theme for the Steam Deck's Game Mode, made for [CSS Loader](https://docs.deckthemes.com/). It has the mood of an early-2000s console menu: a dark sky, a few stars, and a slow silk wave drifting behind your games.
+A dreamy black-and-blue theme for the Steam Deck's Game Mode, made for [CSS Loader](https://docs.deckthemes.com/). It has the mood of an early-2000s console menu: a dark sky, a few stars, and a thin silk veil drifting behind your games.
 
-![Home screen mock-up](docs/home.png)
+![Midnight Channels on a Steam Deck](docs/home.png)
 
-The images here are mock-ups rendered with Steam's own styles, not photos of a Deck.
+The picture above is from a Steam Deck. The smaller ones below are mock-ups rendered with Steam's own styles.
 
 ## Features
 
-- Animated wave and stars behind the home screen
-- Glowing game tiles, navy glass panels and matching menus
+- Animated silk veil and drifting stars behind the home screen, with two other wave styles to choose from
+- Glowing game tiles, navy glass panels, and matching menus and pop-ups
 - Blue-to-cyan sliders, toggles and progress bars
 - Button hints in PlayStation colors
 - Oxanium font across the interface
@@ -40,13 +40,14 @@ Updating this way resets the theme's options to their defaults.
 
 | Option | Choices | Default |
 | --- | --- | --- |
-| Background | Wave, Wave (Still), Glass Panes, Stars Only, Plain | Wave |
+| Background | Silk Veil, Soft Wave, Ribbons (each also as Still), Glass Panes, None | Silk Veil |
+| Stars | Drifting, Still, Few, Off | Drifting |
 | Wave Height | 0 (lowest) to 8 (highest) | 6 |
 | Button Colors | PlayStation, Blue, White | PlayStation |
 | Play Button | Soft Green, Blue, Steam Green | Soft Green |
 | Font | Headings, Everywhere, Steam Default | Everywhere |
 
-Use **Wave (Still)** if you notice stutter or extra battery use.
+If you notice stutter or extra battery use, set **Stars** to **Still** first, then pick a **Still** background.
 
 ## Customizing
 

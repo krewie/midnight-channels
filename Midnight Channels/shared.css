@@ -286,6 +286,21 @@
   background: linear-gradient(90deg, #0a35c8, #1f86ff 55%, #6fe6ff) !important;
 }
 
+/* Pop-ups and confirmation boxes */
+.gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk,
+.DeckVerifiedModalDialog .DialogContent._DialogLayout,
+._6-97Z--OlVs-,
+.wAK96UVHQ2Q-,
+.JrVBIXOJ-Cs- {
+  background: radial-gradient(ellipse 90% 80% at 50% 0, rgba(40, 84, 200, 0.42), transparent), linear-gradient(180deg, #0a1642, #050c24) !important;
+  border-color: rgba(var(--mc-line), 0.55) !important;
+  box-shadow: 0 0 44px rgba(var(--mc-select-glow), 0.35), inset 0 0 18px rgba(var(--mc-haze), 0.25) !important;
+}
+.gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk .DialogHeader {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+
 /* Small pill buttons and the news reader */
 .appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA,
 .discussionwidget_VoteContainer_1uhQY,

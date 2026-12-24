@@ -1,7 +1,7 @@
 {
   "name": "Midnight Channels",
   "author": "krewie",
-  "version": "v1.7",
+  "version": "v1.8.1",
   "target": "System-Wide",
   "manifest_version": 8,
   "description": "Black and blue early-2000s console look: a flowing silk wave under the stars, glowing tiles, cyan titles and yellow headings.",
@@ -19,12 +19,35 @@
   "patches": {
     "Background": {
       "type": "dropdown",
-      "default": "Wave",
+      "default": "Silk Veil",
       "values": {
-        "Wave": {
-          "stars.css": [
+        "Silk Veil": {
+          "wave-veil.css": [
             "bigpicture"
           ],
+          "wave-veil-moving.css": [
+            "bigpicture"
+          ]
+        },
+        "Silk Veil (Still)": {
+          "wave-veil.css": [
+            "bigpicture"
+          ]
+        },
+        "Soft Wave": {
+          "wave-soft.css": [
+            "bigpicture"
+          ],
+          "wave-soft-moving.css": [
+            "bigpicture"
+          ]
+        },
+        "Soft Wave (Still)": {
+          "wave-soft.css": [
+            "bigpicture"
+          ]
+        },
+        "Ribbons": {
           "wave.css": [
             "bigpicture"
           ],
@@ -32,28 +55,42 @@
             "bigpicture"
           ]
         },
-        "Wave (Still)": {
-          "stars.css": [
-            "bigpicture"
-          ],
+        "Ribbons (Still)": {
           "wave.css": [
             "bigpicture"
           ]
         },
         "Glass Panes": {
-          "stars.css": [
-            "bigpicture"
-          ],
           "panes.css": [
             "bigpicture"
           ]
         },
-        "Stars Only": {
+        "None": {}
+      }
+    },
+    "Stars": {
+      "type": "dropdown",
+      "default": "Drifting",
+      "values": {
+        "Drifting": {
+          "stars-many.css": [
+            "bigpicture"
+          ],
+          "stars-moving.css": [
+            "bigpicture"
+          ]
+        },
+        "Still": {
+          "stars-many.css": [
+            "bigpicture"
+          ]
+        },
+        "Few": {
           "stars.css": [
             "bigpicture"
           ]
         },
-        "Plain": {}
+        "Off": {}
       }
     },
     "Wave Height": {

@@ -1,0 +1,16 @@
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > :first-child::before {
+  will-change: transform;
+  animation: mc-stars-drift 320s linear infinite;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > :first-child::after {
+  will-change: transform, opacity;
+  animation: mc-stars-drift 190s linear infinite, mc-stars-twinkle 5s ease-in-out infinite alternate;
+}
+@keyframes mc-stars-drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes mc-stars-twinkle {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}

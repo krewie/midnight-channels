@@ -20,6 +20,8 @@ The picture above is from a Steam Deck. The smaller ones below are mock-ups rend
 
 ![Button hints](docs/buttons.png)
 
+![Pop-ups](docs/popups.png)
+
 ## Install
 
 You need [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) and the CSS Loader plugin.
@@ -63,4 +65,4 @@ The main colors are variables at the top of `Midnight Channels/shared.css`. Chan
 - Font: [Oxanium](https://github.com/sevmeyer/oxanium), under the SIL Open Font License (see `Midnight Channels/FONT-LICENSE.txt`).
 - Made by krewie with Claude.
 
-This is a fan project. It is not affiliated with Valve or Sony and includes none of their artwork.
+This is a fan project. It is not affiliated with Valve or Sony, and the theme itself contains none of their artwork. Game covers in the screenshot belong to their owners.

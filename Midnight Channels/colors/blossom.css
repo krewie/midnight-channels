@@ -1,10 +1,17 @@
 /* Blossom */
 :root {
+  --mc-kn: 1.0 !important;
+  --mc-ke: 0.986 !important;
+  --mc-kd: 0.834 !important;
+  --mc-kp: 0.806 !important;
   --mc-h: 92 !important;
   --mc-s: 0.62 !important;
   --mc-haze: 169, 69, 140 !important;
+  --mc-haze-c: 317.4 42.0% 46.7% !important;
   --mc-line: 233, 160, 215 !important;
+  --mc-line-c: 314.8 62.4% 77.1% !important;
   --mc-select-glow: 216, 89, 192 !important;
+  --mc-select-glow-c: 311.3 62.0% 59.8% !important;
   --mc-tint: hue-rotate(78deg) saturate(0.8) brightness(1) !important;
   --mc-glyph: brightness(0.655) sepia(1) saturate(2.298) hue-rotate(277.8deg) brightness(0.933) drop-shadow(0 0 5px rgba(238, 155, 224, 0.55)) !important;
 }

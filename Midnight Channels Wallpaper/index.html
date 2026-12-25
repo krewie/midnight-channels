@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midnight Channels wallpaper</title>
+  <meta name="claude:search" content="An animated desktop wallpaper: a translucent silk veil with glowing dust flowing through drifting stars, with a clock of twelve glass rods around a swirl of lights, where the rod of the current hour glows, and optional glass cubes, in the style of an early-2000s console menu. It gets brighter by day and darker by night, and changes color every month. A small panel lets you try colors, times and scenes.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Bottom layer: the sky, wave, stars and clock, drawn by the graphics card -->
+  <canvas id="gl"></canvas>
+
+  <!-- Middle layer: the glass cubes, which are ordinary animated pictures -->
+  <div id="cubes"></div>
+
+  <!-- Top layer: the time as numbers, if that is turned on -->
+  <time id="digits"></time>
+
+  <!-- Only used in a normal browser -->
+  <form id="try" hidden></form>
+  <pre id="error" hidden></pre>
+
+  <!-- The order matters: each file uses things from the ones above it -->
+  <script src="settings.js"></script>
+  <script src="shader-background.js"></script>
+  <script src="silk.js"></script>
+  <script src="shader-clock.js"></script>
+  <script src="clock-motion.js"></script>
+  <script src="lights.js"></script>
+  <script src="main.js"></script>
+  <script src="try-panel.js"></script>
+</body>
+</html>

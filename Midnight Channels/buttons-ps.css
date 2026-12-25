@@ -1,17 +1,23 @@
 #Footer img,
 #Footer svg,
+#QuickAccess-Menu .friendlist img[src*="steaminputglyphs"],
+.fp31ZuFBz5c- img,
 .gamepadtabbedpage_Glyphs_N-f57 img {
   filter: var(--mc-glyph, brightness(0.447) sepia(1) saturate(6.673) hue-rotate(195.3deg) brightness(1.270) drop-shadow(0 0 5px rgba(80, 160, 255, 0.55))) !important;
 }
-#Footer img[src*="button_a"] {
+#Footer img[src*="button_a"],
+.fp31ZuFBz5c- img[src*="button_a"] {
   filter: brightness(0.293) sepia(1) saturate(3.545) hue-rotate(193.1deg) brightness(1.851) drop-shadow(0 0 5px rgba(110, 140, 255, 0.7)) !important;
 }
-#Footer img[src*="button_b"] {
+#Footer img[src*="button_b"],
+.fp31ZuFBz5c- img[src*="button_b"] {
   filter: brightness(0.344) sepia(1) saturate(7.866) hue-rotate(319.8deg) brightness(1.346) drop-shadow(0 0 5px rgba(255, 80, 95, 0.65)) !important;
 }
-#Footer img[src*="button_x"] {
+#Footer img[src*="button_x"],
+.fp31ZuFBz5c- img[src*="button_x"] {
   filter: brightness(0.659) sepia(1) saturate(3.042) hue-rotate(285.5deg) brightness(0.950) drop-shadow(0 0 5px rgba(240, 130, 200, 0.65)) !important;
 }
-#Footer img[src*="button_y"] {
+#Footer img[src*="button_y"],
+.fp31ZuFBz5c- img[src*="button_y"] {
   filter: brightness(0.690) sepia(1) saturate(2.574) hue-rotate(103.2deg) brightness(0.869) drop-shadow(0 0 5px rgba(60, 215, 160, 0.65)) !important;
 }

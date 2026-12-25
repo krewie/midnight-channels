@@ -1,0 +1,20 @@
+/* Day: a clear blue sky, dark enough for white text */
+:root {
+  --mc-k: var(--mc-kd) !important;
+  --mc-pane-color: hsl(calc(216 + var(--mc-h, 0)) calc(68% * var(--mc-s, 1)) calc(31% * var(--mc-kp, 1)) / 0.92) !important;
+  --mc-title: hsl(calc(200 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 86%) !important;
+  --mc-text: #f3f8ff !important;
+  --mc-black: hsl(calc(220 + var(--mc-h, 0)) calc(62% * var(--mc-s, 1)) calc(23% * var(--mc-kp, 1))) !important;
+  --mc-panel: hsl(calc(219 + var(--mc-h, 0)) calc(62% * var(--mc-s, 1)) calc(28% * var(--mc-kp, 1))) !important;
+  --mc-bar: hsl(calc(220 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) calc(20% * var(--mc-kp, 1)) / 0.96) !important;
+  --mc-band-a: hsl(calc(206 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) calc(60% * var(--mc-k, 1)) / 0.9) !important;
+  --mc-band-b: hsl(calc(210 + var(--mc-h, 0)) calc(88% * var(--mc-s, 1)) calc(52% * var(--mc-k, 1)) / 0.75) !important;
+  /* every home background takes its sky from here */
+  --mc-sky: linear-gradient(to bottom, hsl(calc(218 + var(--mc-h, 0)) calc(64% * var(--mc-s, 1)) calc(30% * var(--mc-kp, 1))), var(--mc-black)) !important;
+  --mc-horizon: radial-gradient(ellipse 80% 60% at 50% 70%, hsl(calc(206 + var(--mc-h, 0)) calc(75% * var(--mc-s, 1)) calc(52% * var(--mc-kp, 1)) / 0.7), transparent) !important;
+  --mc-haze-a: 0 !important;
+  --mc-cloud-l: calc(1.4 * var(--mc-kp, 1)) !important;
+}
+.ModalOverlayBackground {
+  background: hsl(calc(226 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 8% / 0.8) !important;
+}

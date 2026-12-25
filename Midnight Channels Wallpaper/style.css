@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "MC Oxanium";
+  font-weight: 500;
+  src: url("oxanium.woff2") format("woff2");
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #060b1c;
+}
+
+/* ---------- The three layers ---------- */
+
+#gl,
+#cubes {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#cubes {
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+
+/* The cubes float slowly back and forth. Every second one goes the other way. */
+#cubes img {
+  position: absolute;
+  animation: float-a 31s ease-in-out infinite alternate;
+}
+
+#cubes img:nth-child(2n) {
+  animation-name: float-b;
+  animation-duration: 23s;
+}
+
+@keyframes float-a {
+  from { transform: translate(-1.4vh, 0.9vh); }
+  to   { transform: translate(1.6vh, -0.8vh); }
+}
+
+@keyframes float-b {
+  from { transform: translate(1.3vh, -0.7vh); }
+  to   { transform: translate(-1.9vh, 1vh); }
+}
+
+/* main.js sets how far down this sits, so it always ends up below the clock */
+#digits {
+  position: fixed;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font: 500 min(4.6vh, 7vw) / 1 "MC Oxanium", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 0 0 1.6vh #9cc0ff;
+  opacity: 0;
+  transition: opacity 1.2s;
+}
+
+/* ---------- The panel for trying things in a browser ---------- */
+
+#try {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  box-sizing: border-box;
+  width: min(270px, calc(100vw - 32px));
+  padding: 14px;
+  display: grid;
+  gap: 9px;
+  font: 14px / 1.3 system-ui, sans-serif;
+  color: #dfeaff;
+  background: #0a1030d9;
+  border-radius: 8px;
+  transition: opacity 0.6s;
+}
+
+#try[hidden],
+#error[hidden] {
+  display: none;
+}
+
+#try label {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+#try select {
+  min-width: 0;
+  min-height: 36px;
+  font: inherit;
+  font-size: 16px;
+  color: #fff;
+  background: #18204a;
+  border: 1px solid #3c4a8c;
+  border-radius: 5px;
+}
+
+#try input {
+  width: 100%;
+  min-width: 0;
+  accent-color: #9fc4ff;
+}
+
+#try :focus-visible {
+  outline: 2px solid #fff;
+}
+
+/* Hide the panel and the mouse after a few seconds without moving */
+body.idle {
+  cursor: none;
+}
+
+body.idle #try:not(:focus-within) {
+  opacity: 0;
+}
+
+/* Shows up if a change to a shader file has a typo in it */
+#error {
+  position: fixed;
+  inset: 16px auto auto 16px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 14px;
+  white-space: pre-wrap;
+  font: 14px / 1.5 ui-monospace, Consolas, monospace;
+  color: #ffd9d9;
+  background: #3a0d18f0;
+  border-radius: 8px;
+}

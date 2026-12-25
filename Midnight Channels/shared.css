@@ -1,14 +1,26 @@
 :root {
+  --mc-kn: 1.0;
+  --mc-ke: 0.954;
+  --mc-kd: 0.707;
+  --mc-kp: 0.874;
+  --mc-k: var(--mc-kn);
   --mc-black: hsl(calc(228 + var(--mc-h, 0)) calc(83% * var(--mc-s, 1)) 2.4%);
   --mc-haze: 38, 78, 200;
+  --mc-haze-c: 225.2 68.1% 46.7%;
   --mc-line: 138, 172, 255;
+  --mc-line-c: 222.6 100.0% 77.1%;
   --mc-title: hsl(calc(193 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 68.6%);
   --mc-heading: #e8e06a;
   --mc-text: hsl(calc(206 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 90.6%);
   --mc-select: hsl(calc(210 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%);
   --mc-select-glow: 50, 120, 255;
+  --mc-select-glow-c: 219.5 100.0% 59.8%;
   --mc-panel: hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%);
   --mc-focus: hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1%);
+  --mc-bar: hsl(calc(228 + var(--mc-h, 0)) calc(81% * var(--mc-s, 1)) 6.1% / 0.96);
+  --mc-band-a: hsl(calc(214 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) calc(46% * var(--mc-k, 1)) / 0.85);
+  --mc-band-b: hsl(calc(218 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) calc(36% * var(--mc-k, 1)) / 0.7);
+  --mc-band: linear-gradient(90deg, hsl(calc(214 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) 46% / 0), var(--mc-band-a) 14%, var(--mc-band-b) 60%, hsl(calc(218 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 30% / 0));
   --gpColor-Blue: var(--mc-title) !important;
 }
 
@@ -17,7 +29,7 @@
   background: var(--mc-black);
 }
 .gamepadhome_TabbedContent_cE1Sa {
-  background: radial-gradient(ellipse 70% 240px at 50% 260px, rgba(var(--mc-haze), 0.26), transparent), var(--mc-black);
+  background: radial-gradient(ellipse 70% 240px at 50% 260px, hsl(var(--mc-haze-c) / 0.26), transparent), var(--mc-black);
 }
 .gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt {
   position: absolute;
@@ -26,9 +38,9 @@
   background:
     linear-gradient(to bottom, transparent 80%, var(--mc-black) 100%),
     var(--mc-stars, linear-gradient(transparent, transparent)) center / cover no-repeat,
-    radial-gradient(ellipse 45% 70% at 4% 60%, rgba(var(--mc-haze), 0.42), transparent),
-    radial-gradient(ellipse 75% 65% at 50% 72%, rgba(var(--mc-haze), 0.6), transparent),
-    var(--mc-black);
+    var(--mc-horizon, radial-gradient(ellipse 45% 70% at 4% 60%, hsl(var(--mc-haze-c) / 0.42), transparent)),
+    radial-gradient(ellipse 75% 65% at 50% 72%, hsl(var(--mc-haze-c) / var(--mc-haze-a, 0.6)), transparent),
+    var(--mc-sky, var(--mc-black));
 }
 .gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > * {
   display: none;
@@ -37,9 +49,9 @@
 /* Game tiles: thin glowing frame (Steam's own rules are strong, hence !important) */
 .appportrait_LibraryItemBox_WYgDg {
   box-shadow:
-    0 0 0 1px rgba(var(--mc-line), 0.8),
-    0 0 8px rgba(var(--mc-line), 0.6),
-    0 0 22px rgba(var(--mc-haze), 0.6) !important;
+    0 0 0 1px hsl(var(--mc-line-c) / 0.8),
+    0 0 8px hsl(var(--mc-line-c) / 0.6),
+    0 0 22px hsl(var(--mc-haze-c) / 0.6) !important;
 }
 .appportrait_LibraryItemBox_WYgDg.gpfocus,
 .appportrait_LibraryItemBox_WYgDg.Focusable:focus {
@@ -48,19 +60,19 @@
   outline: 2px solid var(--mc-select) !important;
   outline-offset: 2px !important;
   box-shadow:
-    0 0 14px 4px rgba(var(--mc-select-glow), 0.75),
-    0 0 44px 8px rgba(var(--mc-select-glow), 0.5) !important;
+    0 0 14px 4px hsl(var(--mc-select-glow-c) / 0.75),
+    0 0 44px 8px hsl(var(--mc-select-glow-c) / 0.5) !important;
 }
 .focusring_FocusRing_1IZrQ {
   outline-color: var(--mc-select) !important;
   border-color: var(--mc-select) !important;
-  box-shadow: 0 0 12px rgba(var(--mc-select-glow), 0.8) !important;
+  box-shadow: 0 0 12px hsl(var(--mc-select-glow-c) / 0.8) !important;
 }
 
 /* Titles and headings */
 .basicgamecarousel_CarouselGameLabelWrapper_ZkD6W :not(.basicgamecarousel_SubMessage_1BtXg):not(.basicgamecarousel_SubMessage_1BtXg *) {
   color: var(--mc-title) !important;
-  text-shadow: 0 0 9px rgba(var(--mc-line), 0.7);
+  text-shadow: 0 1px 2px var(--mc-black), 0 0 6px var(--mc-black), 0 0 14px hsl(var(--mc-line-c) / 0.6);
 }
 .gamepadhomerecentgames_RecentGamesHeader_35iRe,
 .gamepadhomerecommended_PlayNextCarouselTitle_2r7cQ,
@@ -76,7 +88,7 @@
 }
 .gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b {
   background: hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1% / 0.6);
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.6);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.6);
 }
 .gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b .gamepadtabbedpage_TabTitle_1nq0i {
   color: #fff;
@@ -98,12 +110,12 @@
 
 /* STEAM menu, Quick Access, context menus */
 .mainmenu_Menu_23IDi {
-  background: radial-gradient(ellipse 120% 50% at 80% 45%, rgba(var(--mc-haze), 0.45), transparent), var(--mc-panel);
-  box-shadow: inset -1px 0 0 rgba(var(--mc-line), 0.6);
+  background: radial-gradient(ellipse 120% 50% at 80% 45%, hsl(var(--mc-haze-c) / 0.45), transparent), var(--mc-panel);
+  box-shadow: inset -1px 0 0 hsl(var(--mc-line-c) / 0.6);
 }
 .mainmenu_Menu_23IDi .gpfocus {
   background: var(--mc-focus) !important;
-  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px rgba(var(--mc-select-glow), 0.8);
+  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px hsl(var(--mc-select-glow-c) / 0.8);
 }
 .mainmenu_Menu_23IDi div {
   color: var(--mc-text) !important;
@@ -141,14 +153,14 @@
 /* Settings: glass panels, headings, sidebar */
 .gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .gamepaddialog_Field_S-_La {
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.4)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.16);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.16);
   border-radius: 6px;
 }
 .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus,
 .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin {
   color: #fff !important;
   background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
-  box-shadow: inset 3px 0 0 var(--mc-select), inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+  box-shadow: inset 3px 0 0 var(--mc-select), inset 0 0 0 1px hsl(var(--mc-line-c) / 0.45) !important;
 }
 .gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle .DialogHeader,
 .gamepadpagedsettings_PagedSettingsDialog_Title_1Px9u {
@@ -170,7 +182,7 @@
 /* Download progress bars */
 .downloads_ProgressBar_1vMU1 {
   background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.3);
 }
 .downloads_ProgressBar_1vMU1 > div {
   background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
@@ -187,7 +199,7 @@
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.3), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.5)) !important;
   border-color: transparent !important;
   border-image: none !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.24) !important;
 }
 .appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq,
 .appactivityday_Event_UVeN0 .appactivityday_EventBody_NEMXh {
@@ -212,12 +224,12 @@
 .appdetailsplaysection_MenuButton_3qDWQ {
   color: var(--mc-text) !important;
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.45), inset 0 0 12px hsl(var(--mc-haze-c) / 0.35) !important;
 }
 .appdetailsplaysection_MenuButton_3qDWQ.gpfocus {
   color: #fff !important;
   background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
-  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px hsl(var(--mc-select-glow-c) / 0.85) !important;
 }
 .appdetailsplaysection_MenuButton_3qDWQ svg {
   color: inherit !important;
@@ -228,7 +240,7 @@
 .gamepadtabbedpage_TabHeaderRowWrapper_2Jobs::before,
 .footer_BasicFooter_3T1iF,
 #Footer {
-  background: hsl(calc(228 + var(--mc-h, 0)) calc(81% * var(--mc-s, 1)) 6.1% / 0.96) !important;
+  background: var(--mc-bar) !important;
 }
 
 /* Button hints (A, B, STEAM, L1, R1) */
@@ -246,7 +258,7 @@
 .gamepadhomefriends_GoToFriends_MVc_6,
 .gamepadhomefriends_InGameGame_KLo2n {
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.34), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.6)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.24);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.24);
 }
 .recentlycompleted_BottomSection_3LyF6 {
   background: hsl(calc(228 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 7.5% / 0.55) !important;
@@ -280,7 +292,7 @@
 }
 .appdetailsachievementssection_AchievementProgressContainer_3ns91 {
   background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.3);
 }
 .appdetailsachievementssection_AchievementProgressContainer_3ns91 .appdetailsachievementssection_AchievementProgress_3Rm36 {
   background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
@@ -293,8 +305,8 @@
 .wAK96UVHQ2Q-,
 .JrVBIXOJ-Cs- {
   background: radial-gradient(ellipse 90% 80% at 50% 0, hsl(calc(223 + var(--mc-h, 0)) calc(67% * var(--mc-s, 1)) 47.1% / 0.42), transparent), linear-gradient(180deg, hsl(calc(227 + var(--mc-h, 0)) calc(74% * var(--mc-s, 1)) 14.9%), hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%)) !important;
-  border-color: rgba(var(--mc-line), 0.55) !important;
-  box-shadow: 0 0 44px rgba(var(--mc-select-glow), 0.35), inset 0 0 18px rgba(var(--mc-haze), 0.25) !important;
+  border-color: hsl(var(--mc-line-c) / 0.55) !important;
+  box-shadow: 0 0 44px hsl(var(--mc-select-glow-c) / 0.35), inset 0 0 18px hsl(var(--mc-haze-c) / 0.25) !important;
 }
 .gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk .DialogHeader {
   color: var(--mc-heading) !important;
@@ -303,14 +315,14 @@
 
 /* STEAM menu while a game is running */
 .mainmenuapprunning_MainMenuAppRunning_1wiEs {
-  background: hsl(calc(228 + var(--mc-h, 0)) calc(81% * var(--mc-s, 1)) 6.1% / 0.96) !important;
+  background: var(--mc-bar) !important;
 }
 .mainmenuapprunning_NavigationColumn_27FEg,
 .MpPJsmTR8Mc-,
 .cTzdmBsj0u8- {
-  background: radial-gradient(ellipse 120% 50% at 80% 45%, rgba(var(--mc-haze), 0.45), transparent), var(--mc-panel) !important;
+  background: radial-gradient(ellipse 120% 50% at 80% 45%, hsl(var(--mc-haze-c) / 0.45), transparent), var(--mc-panel) !important;
   border-image: none !important;
-  border-color: rgba(var(--mc-line), 0.45) !important;
+  border-color: hsl(var(--mc-line-c) / 0.45) !important;
 }
 ._0yCNN1EddGM- {
   --menu-background: hsl(calc(226 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 8.0%) !important;
@@ -328,7 +340,7 @@
 .mainmenuapprunning_NavigationMenuItem_1G0K4.gpfocus {
   color: #fff !important;
   background: var(--mc-focus) !important;
-  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px rgba(var(--mc-select-glow), 0.8);
+  box-shadow: inset 0 0 0 1px var(--mc-select), 0 0 12px hsl(var(--mc-select-glow-c) / 0.8);
 }
 
 /* Controller settings, in the game panel and on their own pages */
@@ -349,14 +361,14 @@
 .mainmenuapprunning_OverlayAchievements_2Qced .achievementsheader_StatsBlock__gDkI,
 .overlayguides_GuideListItemBase_1etIu {
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.34), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.6)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.22);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.22);
 }
 .controllerconfiguratorsummary_ConfigButton_1T2Rs,
 .controllerconfigurator_CurrentConfigurationButton_3lO3w,
 .controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN {
   color: var(--mc-text) !important;
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.45) !important;
 }
 .controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG {
   background: linear-gradient(180deg, hsl(calc(222 + var(--mc-h, 0)) calc(64% * var(--mc-s, 1)) 50.6% / 0.7), hsl(calc(225 + var(--mc-h, 0)) calc(74% * var(--mc-s, 1)) 27.1% / 0.8)) !important;
@@ -369,7 +381,7 @@
 .overlayguides_GuideListItemBase_1etIu.gpfocus {
   color: #fff !important;
   background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
-  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px hsl(var(--mc-select-glow-c) / 0.85) !important;
 }
 .controllerconfiguratorsummary_TitleLabel_3ViNI,
 .controllerconfiguratorsummary_Title_12Taa,
@@ -386,18 +398,18 @@
 .partnereventshared_Button_3P0Tm {
   color: var(--mc-text) !important;
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.6), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.85)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.45) !important;
 }
 .appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA.gpfocus,
 .partnereventshared_Button_3P0Tm.gpfocus {
   color: #fff !important;
   background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
-  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px hsl(var(--mc-select-glow-c) / 0.85) !important;
 }
 .gpfocus .basicpartnereventspage_BasicPartnerEvent_2yuwU {
   border-color: var(--mc-select) !important;
   outline-color: var(--mc-select) !important;
-  box-shadow: 0 0 24px 4px rgba(var(--mc-select-glow), 0.6) !important;
+  box-shadow: 0 0 24px 4px hsl(var(--mc-select-glow-c) / 0.6) !important;
 }
 
 /* News reader: navy panel, banner blur darkened behind the text */
@@ -441,7 +453,7 @@
 /* Sliders: dark slot, light running from deep blue to cyan */
 .gamepadslider_SliderTrack_Mq25N {
   background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.3);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.3);
 }
 .gamepadslider_SliderTrack_Mq25N::before {
   background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
@@ -459,7 +471,7 @@
 /* Toggles */
 .gamepaddialog_ToggleRail_2JtC3 {
   background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.35);
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.35);
 }
 .gamepaddialog_ToggleRail_2JtC3::before {
   background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 59.2%) 60%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
@@ -469,7 +481,7 @@
 .gamepaddialog_Button_1kn70.DialogButton:not(.BarButton) {
   color: var(--mc-text) !important;
   background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(60% * var(--mc-s, 1)) 39.2% / 0.42), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 11.0% / 0.75)) !important;
-  box-shadow: inset 0 0 0 1px rgba(var(--mc-line), 0.45), inset 0 0 12px rgba(var(--mc-haze), 0.35) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.45), inset 0 0 12px hsl(var(--mc-haze-c) / 0.35) !important;
 }
 .gamepaddialog_Button_1kn70.DialogButton.Primary {
   color: #fff !important;
@@ -478,7 +490,7 @@
 .gamepaddialog_Button_1kn70.DialogButton.gpfocus:not(.BarButton):not(.Destructive) {
   color: #fff !important;
   background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
-  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px rgba(var(--mc-select-glow), 0.85) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px hsl(var(--mc-select-glow-c) / 0.85) !important;
   text-shadow: 0 0 8px hsl(calc(198 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 87.3% / 0.8);
 }
 .gamepaddialog_Button_1kn70.DialogButton.gpfocus.Destructive {
@@ -488,6 +500,228 @@
 .gamepaddialog_Button_1kn70.DialogButton.Disabled,
 .gamepaddialog_Button_1kn70.DialogButton[disabled] {
   opacity: 0.5;
+}
+
+/* Downloads page. Steam has no readable names for these, so they are its own short ones. */
+.BasicUI .kBw3oxuz7a0-,
+.BasicUI .qydqUDB15Ng-,
+.qydqUDB15Ng-.siWAbdBaY88- .LDZidyvZoS0- {
+  background: transparent !important;
+}
+.BasicUI .kBw3oxuz7a0- {
+  background: radial-gradient(ellipse 60% 120% at 78% 0, hsl(var(--mc-haze-c) / 0.28), transparent), var(--mc-panel) !important;
+}
+.jJwiIDfMuJE- .E-VA5n4h1iQ- {
+  color: var(--mc-heading) !important;
+  text-shadow: 0 0 12px rgba(232, 224, 106, 0.35);
+}
+.jJwiIDfMuJE- .pGpKExu33WQ- {
+  background: linear-gradient(90deg, hsl(var(--mc-line-c) / 0.45), hsl(var(--mc-line-c) / 0.08)) !important;
+}
+.zszYalcFI4k-:not(.SEwV3YKvrP0-),
+.ZisHgE4PLYc- {
+  color: var(--mc-title) !important;
+}
+.bUnE1y97uIw-.gpfocus .JrWOCrOivs0-:not(.siWAbdBaY88-) {
+  animation: none !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
+}
+.bUnE1y97uIw-.gpfocus .JrWOCrOivs0-:not(.siWAbdBaY88-) .ZisHgE4PLYc- {
+  color: #fff !important;
+}
+.bUnE1y97uIw-.gpfocus .JrWOCrOivs0- ._7857uPIMnqs-.DialogButton svg {
+  color: #fff !important;
+}
+/* The glow got cut off at the edge of the list, so the frame sits inside the picture here */
+.bUnE1y97uIw- .appportrait_LibraryItemBox_WYgDg {
+  box-shadow: none !important;
+  outline: 1px solid hsl(var(--mc-line-c) / 0.8) !important;
+  outline-offset: -1px !important;
+}
+
+/* "Finishing downloads before sleeping" */
+._909qDfppyy8- {
+  background: radial-gradient(ellipse 75% 60% at 50% 55%, hsl(var(--mc-haze-c) / 0.3), transparent), var(--mc-black) !important;
+}
+._909qDfppyy8- .AtuzVsq84cM- {
+  color: var(--mc-title) !important;
+}
+._92PlcGEiEOI- {
+  color: var(--mc-text) !important;
+}
+._92PlcGEiEOI- .Jdh5xEDKkUY- {
+  color: var(--mc-text) !important;
+}
+
+/* Steam's general progress bar */
+.SdxWUK9cfZk- {
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(78% * var(--mc-s, 1)) 1.8%) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.3);
+}
+.SdxWUK9cfZk- > .HdqP7qEXraE- {
+  background: linear-gradient(90deg, hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 41.2%), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56.1%) 55%, hsl(calc(190 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 71.8%)) !important;
+}
+
+/* Dropdowns: the current choice gets a small light instead of a grey bar */
+.gamepadcontextmenu_contextMenuItem_1sdvo:hover:not(.gamepadcontextmenu_Focused_X813r) {
+  background: hsl(calc(222 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 20%) !important;
+}
+.gamepadcontextmenu_contextMenuItem_1sdvo.o-m6qQ4jCNo-:not(.gamepadcontextmenu_Focused_X813r) {
+  color: #fff !important;
+  background: radial-gradient(circle at calc(100% - 20px) 50%, #fff 0 1.5px, hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 76%) 3.5px, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58% / 0.55) 5px, transparent 11px), var(--mc-panel) !important;
+}
+.gamepadcontextmenu_contextMenuItem_1sdvo.POMfRmARNdU-.gamepadcontextmenu_Focused_X813r {
+  background: linear-gradient(90deg, #96200f, #e0452a 14%, #96200f) !important;
+}
+
+/* Game settings: status box, versions table and text boxes */
+._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ-,
+._2udqjZxUYZ8- .DialogBody .X1ChXI1mIQg-,
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c- {
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.34), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.6)) !important;
+}
+._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ- {
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.16);
+}
+._2udqjZxUYZ8- .DialogBody .gIYZ7qOenbg-._5qe2YdcniMo- {
+  background: #fff !important;
+  filter: none !important;
+  box-shadow: 0 0 8px 2px hsl(var(--mc-select-glow-c) / 0.95);
+}
+._2udqjZxUYZ8- .DialogBody .X1ChXI1mIQg-,
+._2udqjZxUYZ8- .DialogBody .X1ChXI1mIQg- * {
+  color: var(--mc-title) !important;
+}
+._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- {
+  border-color: hsl(var(--mc-line-c) / 0.2) !important;
+  box-shadow: none !important;
+}
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocus,
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocuswithin {
+  color: #fff !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
+}
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c- .nH9IZR2K0pI- {
+  border-color: transparent !important;
+}
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c- input[type="radio"] {
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px hsl(calc(212 + var(--mc-h, 0)) calc(40% * var(--mc-s, 1)) 60%);
+}
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c- input[type="radio"]:checked {
+  background: radial-gradient(circle at 40% 35%, #fff 20%, hsl(calc(194 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 80%) 50%, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58%));
+  box-shadow: 0 0 8px 2px hsl(var(--mc-select-glow-c) / 0.95);
+}
+/* This one has no padding, so a frame would cut through its text */
+._2udqjZxUYZ8- .DialogBody .klsV0tIt4c0- {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.BasicUI .UyZdvt4zZpI- {
+  color: var(--mc-text) !important;
+  background: hsl(calc(231 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 4% / 0.8) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.4) !important;
+}
+.BasicUI .UyZdvt4zZpI-.gpfocus {
+  color: #fff !important;
+  background: hsl(calc(224 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 14%) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 14px 1px hsl(var(--mc-select-glow-c) / 0.7) !important;
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r {
+  border-color: transparent !important;
+}
+
+/* Storage: drive tabs, list and usage bar */
+.BasicUI .z0k0gBV8FBA-._2Kd9iR6ekFY- {
+  background: hsl(calc(216 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 33.1% / 0.6) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.6);
+}
+.BasicUI .z0k0gBV8FBA-:focus,
+.BasicUI .z0k0gBV8FBA-.gpfocus {
+  background: linear-gradient(180deg, hsl(calc(214 + var(--mc-h, 0)) calc(79% * var(--mc-s, 1)) 54.3%), hsl(calc(222 + var(--mc-h, 0)) calc(76% * var(--mc-s, 1)) 35.5%)) !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(203 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82.4%), 0 0 16px 2px hsl(var(--mc-select-glow-c) / 0.85) !important;
+}
+.BasicUI .z0k0gBV8FBA-:focus > svg,
+.BasicUI .z0k0gBV8FBA-:focus .OjuGFLJQEkg-,
+.BasicUI .z0k0gBV8FBA-:focus .PudT8BgYLqA- {
+  color: #fff !important;
+}
+.BasicUI .z0k0gBV8FBA- ._7Oo4nq0m5-A- svg {
+  color: #ffc82c !important;
+}
+.GWoTl7XqUdw- ._1-MOzqQXfig- {
+  color: var(--mc-title) !important;
+}
+.GWoTl7XqUdw- ._1-MOzqQXfig- .ThQH2C25hxo- {
+  background: linear-gradient(90deg, hsl(var(--mc-line-c) / 0.45), hsl(var(--mc-line-c) / 0.08)) !important;
+}
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-:focus,
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-.gpfocus {
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
+}
+.GWoTl7XqUdw- .lKEFAr8Gjoc- .appportrait_LibraryItemBox_WYgDg {
+  box-shadow: 0 0 0 1px hsl(var(--mc-line-c) / 0.8) !important;
+}
+.g4noNqBtBXA- {
+  background: repeating-linear-gradient(315deg, hsl(calc(224 + var(--mc-h, 0)) calc(50% * var(--mc-s, 1)) 15%), hsl(calc(224 + var(--mc-h, 0)) calc(50% * var(--mc-s, 1)) 15%) 10px, hsl(calc(224 + var(--mc-h, 0)) calc(50% * var(--mc-s, 1)) 19%) 10px 20px) !important;
+}
+._8cX9t4ga0cM- {
+  background-color: hsl(calc(224 + var(--mc-h, 0)) calc(50% * var(--mc-s, 1)) 30%) !important;
+}
+
+/* Settings: update timing box and recording choices */
+.qGe1GQebZIg-,
+.lTCTwzSuWec- {
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.4)) !important;
+  border-color: transparent !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.16) !important;
+}
+.lTCTwzSuWec-.wUV6ipJKOzY- {
+  background: hsl(calc(218 + var(--mc-h, 0)) calc(66% * var(--mc-s, 1)) 30% / 0.42) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.4) !important;
+}
+.lTCTwzSuWec-:hover,
+.lTCTwzSuWec-.gpfocus {
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(69% * var(--mc-s, 1)) 49.8% / 0.6), hsl(calc(222 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 32.2% / 0.42)) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.6), 0 0 14px hsl(var(--mc-select-glow-c) / 0.5) !important;
+}
+.lTCTwzSuWec- .geY4Y2WGjNE- {
+  width: 16px !important;
+  height: 16px !important;
+  margin: 3px 8px 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(212 + var(--mc-h, 0)) calc(40% * var(--mc-s, 1)) 60%);
+}
+.lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI- {
+  background: radial-gradient(circle at 40% 35%, #fff 20%, hsl(calc(194 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 80%) 50%, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58%)) !important;
+  box-shadow: 0 0 10px 3px hsl(var(--mc-select-glow-c) / 0.95);
+}
+
+/* The small mark at the left edge that shows which page is open */
+.qoFVlqx8dbI-,
+.I5FqiCatswM-,
+.Ulsx99PMD-Q-,
+.mainmenu_ActiveDot_1uLVH {
+  background: hsl(calc(200 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82%) !important;
+  box-shadow: 0 0 10px 2px hsl(var(--mc-select-glow-c) / 0.9);
+}
+.IPKWJkwOuVw- .Ulsx99PMD-Q- {
+  display: none !important;
+}
+
+/* Steam's own blue picture for games without artwork */
+img[src*="/images/library_capsule"],
+img[src*="/images/library_hero"],
+img[src*="/images/defaultappheader"],
+img[src*="/images/defaultAppHero"] {
+  filter: var(--mc-tint, none) !important;
 }
 
 /* Waves and cubes follow the chosen color */

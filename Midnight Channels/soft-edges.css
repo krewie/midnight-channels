@@ -1,0 +1,134 @@
+/* Selected rows: a soft band of light with no outline */
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus,
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin,
+.mainmenu_Menu_23IDi .gpfocus,
+.mainmenuapprunning_NavigationMenuItem_1G0K4.gpfocus,
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r,
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gpfocus,
+.appdetailsprimarylinkssection_Anchor_DY4_w.gpfocus,
+.bUnE1y97uIw-.gpfocus .JrWOCrOivs0-:not(.siWAbdBaY88-),
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-:focus,
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-.gpfocus,
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocus,
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocuswithin {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: var(--mc-band) !important;
+  -webkit-mask-image: linear-gradient(transparent, #000 9px, #000 calc(100% - 9px), transparent);
+}
+/* The open settings page, when you're not on it: the same band, dimmer */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB:not(.gpfocus) {
+  border-radius: 0 !important;
+  background: linear-gradient(90deg, hsl(calc(214 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) 46% / 0), hsl(calc(214 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 40% / 0.45) 14%, hsl(calc(218 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 34% / 0.3) 60%, hsl(calc(218 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 30% / 0)) !important;
+  -webkit-mask-image: linear-gradient(transparent, #000 9px, #000 calc(100% - 9px), transparent);
+}
+/* The right-click menu needs its own color kept underneath */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r {
+  background-color: var(--mc-panel) !important;
+  -webkit-mask-image: none;
+}
+/* Notifications: no outline, fading out to the right */
+.shorttemplates_ShortTemplate_29NLb,
+.standardtemplates_StandardTemplate_3e_DB {
+  box-shadow: none !important;
+  background: linear-gradient(90deg, hsl(calc(218 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 24%) 35%, hsl(calc(222 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 14% / 0.75) 75%, hsl(calc(222 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 12% / 0)) !important;
+}
+/* Uninstall and similar keep their red */
+.gamepadcontextmenu_contextMenuItem_1sdvo.POMfRmARNdU-.gamepadcontextmenu_Focused_X813r {
+  background-color: var(--mc-panel) !important;
+  background-image: linear-gradient(90deg, transparent, #c93a22 14%, #96200f 60%, transparent) !important;
+}
+/* Table rows sit against each other, so only the ends fade */
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocus,
+._2udqjZxUYZ8- .DialogBody ._5riNLTXRS8c-.gpfocuswithin {
+  background-color: var(--mc-panel) !important;
+  -webkit-mask-image: none !important;
+}
+/* Rows with a game picture: keep the picture whole, and let the light start at its edge */
+.bUnE1y97uIw-.gpfocus .JrWOCrOivs0-:not(.siWAbdBaY88-),
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-:focus,
+.BasicUI .GWoTl7XqUdw- .lKEFAr8Gjoc-.gpfocus {
+  background: linear-gradient(90deg, transparent calc(var(--mc-art, 148px) - 4px), var(--mc-band-a) calc(var(--mc-art, 148px) + 30px), var(--mc-band-b) 65%, transparent) !important;
+  -webkit-mask: linear-gradient(#000, #000) 0 0 / var(--mc-art, 148px) 100% no-repeat, linear-gradient(transparent, #000 9px, #000 calc(100% - 9px), transparent) !important;
+}
+.GWoTl7XqUdw- .lKEFAr8Gjoc- {
+  --mc-art: 106px;
+}
+
+/* Boxes that hold things: the dark pane stays, the outline is barely there */
+.appactivityday_Event_UVeN0,
+.appdetailssection_AppDetailsSectionContainer_31ptF.appdetailssection_RightColumnSection_3KfxI,
+.appdetailsactivitysection_NoActivity_2-kDc,
+.appdetailscommunityfeed_CommunityItem_3QS6O,
+.appdetailsprimarylinkssection_Anchor_DY4_w:not(.gpfocus),
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei,
+.gamepadhomewhatsnew_EventInfo_6TGe7,
+.recentlycompleted_RecentlyCompletedItem_3OC7i,
+.gamepadhomefriends_FavoriteFriend_3SLpz,
+.gamepadhomefriends_GoToFriends_MVc_6,
+.gamepadhomefriends_InGameGame_KLo2n,
+.controllerconfigurator_CommunityConfigsCallout_1xfC8,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_AchievementListItemBase_2Kmn7,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_GlobalAchievementListItem_316Uo,
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementsheader_StatsBlock__gDkI,
+.overlayguides_GuideListItemBase_1etIu,
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN,
+.lTCTwzSuWec- {
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.09) !important;
+}
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN,
+.lTCTwzSuWec-.wUV6ipJKOzY- {
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.45)) !important;
+}
+.appdetailssection_Highlight_38t1m {
+  background: linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.45)) !important;
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.09) !important;
+}
+.lTCTwzSuWec-.wUV6ipJKOzY-:not(.gpfocus) {
+  box-shadow: inset 0 0 0 1px hsl(var(--mc-line-c) / 0.09) !important;
+}
+/* "You're on it" is the same band of light everywhere */
+.mainmenuapprunning_OverlayAchievements_2Qced .achievementslist_AchievementListItemBase_2Kmn7.gpfocus,
+.overlayguides_GuideListItemBase_1etIu.gpfocus,
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.gpfocus,
+.gamepadhomefriends_FavoriteFriend_3SLpz.gpfocus,
+.gamepadhomefriends_GoToFriends_MVc_6.gpfocus,
+.gamepadhomefriends_InGameGame_KLo2n.gpfocus,
+.lTCTwzSuWec-.gpfocus,
+.lTCTwzSuWec-:hover,
+.lTCTwzSuWec-.wUV6ipJKOzY-.gpfocus {
+  color: #fff !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: var(--mc-band) !important;
+  -webkit-mask-image: linear-gradient(transparent, #000 9px, #000 calc(100% - 9px), transparent);
+}
+/* Cards with pictures keep their pane under the band, so the picture stays whole */
+.gpfocus .gamepadhomewhatsnew_EventInfo_6TGe7,
+.recentlycompleted_RecentlyCompletedItem_3OC7i.gpfocus,
+.gpfocus .recentlycompleted_RecentlyCompletedItem_3OC7i,
+.appactivityday_Event_UVeN0.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_Event_UVeN0.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeUpdate_39Zk3.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventLargeImage_Container_Libri.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventMediumImage_By7D9.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_PartnerEventTextOnly_3QRf-.gpfocus,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_Event_UVeN0,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventLargeUpdate_39Zk3,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventLargeImage_Container_Libri,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventMediumImage_By7D9,
+.appactivityday_Event_UVeN0 .gpfocus > .appactivityday_PartnerEventTextOnly_3QRf-,
+.appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq.gpfocus,
+.appactivityday_Event_UVeN0 .appactivityday_EventBody_NEMXh.gpfocus {
+  color: #fff !important;
+  box-shadow: none !important;
+  background: var(--mc-band), linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.45)) !important;
+}
+/* The controller layout in use gets the same small light as the current choice in a dropdown */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG:not(.gpfocus) {
+  color: #fff !important;
+  background: radial-gradient(circle at calc(100% - 20px) 50%, #fff 0 1.5px, hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 76%) 3.5px, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58% / 0.55) 5px, transparent 11px), linear-gradient(180deg, hsl(calc(224 + var(--mc-h, 0)) calc(61% * var(--mc-s, 1)) 34.1% / 0.24), hsl(calc(228 + var(--mc-h, 0)) calc(71% * var(--mc-s, 1)) 13.3% / 0.45)) !important;
+}
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG.gpfocus {
+  background: radial-gradient(circle at calc(100% - 20px) 50%, #fff 0 1.5px, hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 76%) 3.5px, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58% / 0.55) 5px, transparent 11px), var(--mc-band) !important;
+}

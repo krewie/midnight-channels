@@ -1,10 +1,17 @@
 /* Rose */
 :root {
+  --mc-kn: 1.0 !important;
+  --mc-ke: 1.0 !important;
+  --mc-kd: 0.816 !important;
+  --mc-kp: 0.837 !important;
   --mc-h: 112 !important;
   --mc-s: 0.8 !important;
   --mc-haze: 184, 54, 103 !important;
+  --mc-haze-c: 337.4 54.6% 46.7% !important;
   --mc-line: 243, 150, 189 !important;
+  --mc-line-c: 334.8 79.5% 77.1% !important;
   --mc-select-glow: 234, 71, 148 !important;
+  --mc-select-glow-c: 331.7 79.5% 59.8% !important;
   --mc-tint: hue-rotate(99deg) saturate(0.8) brightness(1) !important;
   --mc-glyph: brightness(0.514) sepia(1) saturate(2.240) hue-rotate(286.2deg) brightness(1.053) drop-shadow(0 0 5px rgba(255, 138, 184, 0.55)) !important;
 }

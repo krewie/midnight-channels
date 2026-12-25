@@ -1,0 +1,47 @@
+/* Thin line of light, after the PlayStation BB Navigator */
+.gamepadslider_SliderTrack_Mq25N,
+.downloads_ProgressBar_1vMU1,
+.appdetailsachievementssection_AchievementProgressContainer_3ns91,
+.SdxWUK9cfZk- {
+  overflow: visible !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(90deg, transparent, hsl(calc(214 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) 48%) 7%, hsl(calc(214 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) 48%) 90%, transparent) center / 100% 2px no-repeat !important;
+  filter: drop-shadow(0 0 4px hsl(var(--mc-select-glow-c) / 0.9));
+}
+
+/* Downloads and achievements: straight fill that brightens toward the end */
+.downloads_ProgressBar_1vMU1 > div,
+.appdetailsachievementssection_AchievementProgressContainer_3ns91 .appdetailsachievementssection_AchievementProgress_3Rm36,
+.SdxWUK9cfZk- > .HdqP7qEXraE- {
+  border-radius: 0 !important;
+  background: linear-gradient(90deg, transparent, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56%) 12%, hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 74%) 65%, #f2fdff) center / 100% 6px no-repeat !important;
+}
+
+/* Sliders: straight fill, upright marker, paler empty part so it can be read */
+.gamepadslider_SliderTrack_Mq25N {
+  background: linear-gradient(hsl(calc(214 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 50%), hsl(calc(214 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 50%)) center / 100% 2px no-repeat !important;
+}
+.gpfocus .gamepadslider_SliderTrack_Mq25N {
+  background-image: linear-gradient(hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82% / 0.45), hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 82% / 0.45)) !important;
+}
+.gamepadslider_SliderTrack_Mq25N::before {
+  border-radius: 0 !important;
+  background: linear-gradient(90deg, hsl(calc(214 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 56%), hsl(calc(196 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 76%)) center / 100% 4px no-repeat !important;
+}
+.gpfocus .gamepadslider_SliderTrack_Mq25N::before {
+  background: linear-gradient(90deg, hsl(calc(206 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 72%), #fff) center / 100% 6px no-repeat !important;
+}
+.gamepadslider_SliderHandle_2yVKj {
+  scale: 1;
+  border-radius: 0 !important;
+  background: linear-gradient(#fff, #fff) center / 4px 16px no-repeat !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0 4px hsl(calc(202 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66%));
+}
+.gpfocus .gamepadslider_SliderHandle_2yVKj {
+  scale: 1;
+  background-size: 6px 22px !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0 6px hsl(calc(202 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 76%));
+}

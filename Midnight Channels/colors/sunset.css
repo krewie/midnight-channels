@@ -1,10 +1,17 @@
 /* Sunset */
 :root {
+  --mc-kn: 1.0 !important;
+  --mc-ke: 0.93 !important;
+  --mc-kd: 0.827 !important;
+  --mc-kp: 0.715 !important;
   --mc-h: 160 !important;
   --mc-s: 0.88 !important;
   --mc-haze: 190, 108, 48 !important;
+  --mc-haze-c: 25.4 59.7% 46.7% !important;
   --mc-line: 248, 184, 145 !important;
+  --mc-line-c: 22.7 88.0% 77.1% !important;
   --mc-select-glow: 243, 121, 62 !important;
+  --mc-select-glow-c: 19.6 88.3% 59.8% !important;
   --mc-tint: hue-rotate(141deg) saturate(0.8) brightness(1) !important;
   --mc-glyph: brightness(0.621) sepia(1) saturate(7.423) hue-rotate(320.7deg) brightness(1.222) drop-shadow(0 0 5px rgba(255, 171, 107, 0.55)) !important;
   --mc-title: #ffb57d !important;

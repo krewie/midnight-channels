@@ -1,10 +1,17 @@
 /* Frost */
 :root {
+  --mc-kn: 1.0 !important;
+  --mc-ke: 0.804 !important;
+  --mc-kd: 0.631 !important;
+  --mc-kp: 0.715 !important;
   --mc-h: -14 !important;
   --mc-s: 0.6 !important;
   --mc-haze: 70, 117, 168 !important;
+  --mc-haze-c: 211.2 41.2% 46.7% !important;
   --mc-line: 161, 198, 232 !important;
+  --mc-line-c: 208.7 60.7% 77.1% !important;
   --mc-select-glow: 91, 162, 214 !important;
+  --mc-select-glow-c: 205.4 60.0% 59.8% !important;
   --mc-tint: hue-rotate(9deg) saturate(0.6) brightness(1) !important;
   --mc-glyph: brightness(0.626) sepia(1) saturate(0.887) hue-rotate(157.3deg) brightness(1.049) drop-shadow(0 0 5px rgba(169, 211, 234, 0.55)) !important;
 }

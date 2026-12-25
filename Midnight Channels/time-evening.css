@@ -1,0 +1,18 @@
+/* Evening: a deep blue instead of near black */
+:root {
+  --mc-k: var(--mc-ke) !important;
+  --mc-pane-color: hsl(calc(216 + var(--mc-h, 0)) calc(68% * var(--mc-s, 1)) 17% / 0.92) !important;
+  --mc-black: hsl(calc(226 + var(--mc-h, 0)) calc(70% * var(--mc-s, 1)) 9%) !important;
+  --mc-panel: hsl(calc(224 + var(--mc-h, 0)) calc(68% * var(--mc-s, 1)) 15%) !important;
+  --mc-bar: hsl(calc(226 + var(--mc-h, 0)) calc(72% * var(--mc-s, 1)) 12% / 0.96) !important;
+  --mc-band-a: hsl(calc(212 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) calc(52% * var(--mc-k, 1)) / 0.9) !important;
+  --mc-band-b: hsl(calc(216 + var(--mc-h, 0)) calc(82% * var(--mc-s, 1)) calc(42% * var(--mc-k, 1)) / 0.75) !important;
+  /* every home background takes its sky from here */
+  --mc-sky: linear-gradient(to bottom, hsl(calc(228 + var(--mc-h, 0)) calc(65% * var(--mc-s, 1)) 12%), var(--mc-black)) !important;
+  --mc-horizon: radial-gradient(ellipse 80% 60% at 50% 70%, hsl(calc(218 + var(--mc-h, 0)) calc(75% * var(--mc-s, 1)) 30% / 0.75), transparent) !important;
+  --mc-haze-a: 0 !important;
+  --mc-cloud-l: 1.15 !important;
+}
+.ModalOverlayBackground {
+  background: hsl(calc(226 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 4% / 0.8) !important;
+}

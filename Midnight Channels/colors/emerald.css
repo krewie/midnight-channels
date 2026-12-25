@@ -1,10 +1,17 @@
 /* Emerald */
 :root {
+  --mc-kn: 0.755 !important;
+  --mc-ke: 0.613 !important;
+  --mc-kd: 0.522 !important;
+  --mc-kp: 0.55 !important;
   --mc-h: -58 !important;
   --mc-s: 0.75 !important;
   --mc-haze: 58, 180, 154 !important;
+  --mc-haze-c: 167.2 51.3% 46.7% !important;
   --mc-line: 153, 240, 218 !important;
+  --mc-line-c: 164.8 74.4% 77.1% !important;
   --mc-select-glow: 76, 229, 182 !important;
+  --mc-select-glow-c: 161.6 74.6% 59.8% !important;
   --mc-tint: hue-rotate(318deg) saturate(0.6) brightness(1.15) !important;
   --mc-glyph: brightness(0.785) sepia(1) saturate(2.229) hue-rotate(86.4deg) brightness(0.890) drop-shadow(0 0 5px rgba(111, 227, 187, 0.55)) !important;
 }

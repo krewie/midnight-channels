@@ -1,0 +1,213 @@
+{
+  "title": "Midnight Channels",
+  "description": "A silk veil, drifting stars and a clock of twelve glass rods around a swirl of lights. Brighter by day, darker by night, and a new color every month.",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "type": "web",
+  "tags": [
+    "Abstract"
+  ],
+  "visibility": "private",
+  "general": {
+    "properties": {
+      "color": {
+        "order": 1,
+        "text": "Color",
+        "type": "combo",
+        "value": "month",
+        "options": [
+          {
+            "label": "New every month",
+            "value": "month"
+          },
+          {
+            "label": "Midnight",
+            "value": "Midnight"
+          },
+          {
+            "label": "Frost",
+            "value": "Frost"
+          },
+          {
+            "label": "Lagoon",
+            "value": "Lagoon"
+          },
+          {
+            "label": "Emerald",
+            "value": "Emerald"
+          },
+          {
+            "label": "Aurora",
+            "value": "Aurora"
+          },
+          {
+            "label": "Amber",
+            "value": "Amber"
+          },
+          {
+            "label": "Sunset",
+            "value": "Sunset"
+          },
+          {
+            "label": "Ember",
+            "value": "Ember"
+          },
+          {
+            "label": "Rose",
+            "value": "Rose"
+          },
+          {
+            "label": "Blossom",
+            "value": "Blossom"
+          },
+          {
+            "label": "Violet",
+            "value": "Violet"
+          },
+          {
+            "label": "Smoke",
+            "value": "Smoke"
+          }
+        ]
+      },
+      "time": {
+        "order": 2,
+        "text": "Time of day",
+        "type": "combo",
+        "value": "auto",
+        "options": [
+          {
+            "label": "Follow the clock",
+            "value": "auto"
+          },
+          {
+            "label": "Night",
+            "value": "night"
+          },
+          {
+            "label": "Evening",
+            "value": "evening"
+          },
+          {
+            "label": "Day",
+            "value": "day"
+          }
+        ]
+      },
+      "scene": {
+        "order": 3,
+        "text": "Scene",
+        "type": "combo",
+        "value": "veil",
+        "options": [
+          {
+            "label": "Silk Veil",
+            "value": "veil"
+          },
+          {
+            "label": "Cubes and Veil",
+            "value": "both"
+          },
+          {
+            "label": "Glass Cubes",
+            "value": "cubes"
+          }
+        ]
+      },
+      "clock": {
+        "order": 4,
+        "text": "Clock",
+        "type": "combo",
+        "value": "glass",
+        "options": [
+          {
+            "label": "Glass rods",
+            "value": "glass"
+          },
+          {
+            "label": "Glass rods with numbers",
+            "value": "digits"
+          },
+          {
+            "label": "Off",
+            "value": "off"
+          }
+        ]
+      },
+      "motion": {
+        "order": 5,
+        "text": "Clock motion",
+        "type": "combo",
+        "value": "ps2",
+        "options": [
+          {
+            "label": "Like the PS2",
+            "value": "ps2"
+          },
+          {
+            "label": "Calm, no flip",
+            "value": "calm"
+          }
+        ]
+      },
+      "stars": {
+        "order": 6,
+        "text": "Stars",
+        "type": "combo",
+        "value": "normal",
+        "options": [
+          {
+            "label": "Normal",
+            "value": "normal"
+          },
+          {
+            "label": "Few",
+            "value": "few"
+          },
+          {
+            "label": "Many",
+            "value": "many"
+          },
+          {
+            "label": "Off",
+            "value": "off"
+          }
+        ]
+      },
+      "speed": {
+        "order": 7,
+        "text": "Speed",
+        "type": "slider",
+        "min": 0,
+        "max": 300,
+        "value": 100,
+        "fraction": false
+      },
+      "height": {
+        "order": 8,
+        "text": "Veil height",
+        "type": "slider",
+        "min": 20,
+        "max": 80,
+        "value": 50,
+        "fraction": false
+      },
+      "detail": {
+        "order": 9,
+        "text": "Resolution",
+        "type": "combo",
+        "value": "full",
+        "options": [
+          {
+            "label": "Full, up to 4K",
+            "value": "full"
+          },
+          {
+            "label": "Lighter",
+            "value": "light"
+          }
+        ]
+      }
+    }
+  }
+}

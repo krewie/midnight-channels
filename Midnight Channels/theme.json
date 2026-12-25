@@ -1,7 +1,7 @@
 {
   "name": "Midnight Channels",
   "author": "krewie",
-  "version": "v1.9.5",
+  "version": "v2.0",
   "target": "System-Wide",
   "manifest_version": 8,
   "description": "Black and blue early-2000s console look: a silk veil or glass cubes under drifting stars, glowing tiles, and twelve colors to choose from.",
@@ -272,6 +272,77 @@
         }
       }
     },
+    "Button Style": {
+      "type": "dropdown",
+      "default": "Light Line",
+      "values": {
+        "Light Line": {
+          "buttons-line.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ]
+        },
+        "Framed": {}
+      }
+    },
+    "Slider Style": {
+      "type": "dropdown",
+      "default": "Light Line",
+      "values": {
+        "Light Line": {
+          "sliders-line.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ]
+        },
+        "Glowing Bar": {}
+      }
+    },
+    "Toggle Style": {
+      "type": "dropdown",
+      "default": "Orb",
+      "values": {
+        "Orb": {
+          "toggles-orb.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ]
+        },
+        "Switch": {}
+      }
+    },
+    "Pop-up Style": {
+      "type": "dropdown",
+      "default": "Soft Glass",
+      "values": {
+        "Soft Glass": {
+          "popup-soft.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess"
+          ]
+        },
+        "Framed": {}
+      }
+    },
+    "Soft Edges": {
+      "type": "dropdown",
+      "default": "On",
+      "values": {
+        "On": {
+          "soft-edges.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Off": {}
+      }
+    },
     "Button Colors": {
       "type": "dropdown",
       "default": "PlayStation",
@@ -337,6 +408,29 @@
           ]
         },
         "Steam Default": {}
+      }
+    },
+    "Time of Day": {
+      "type": "dropdown",
+      "default": "Evening",
+      "values": {
+        "Night": {},
+        "Evening": {
+          "time-evening.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        },
+        "Day": {
+          "time-day.css": [
+            "bigpicture",
+            "MainMenu",
+            "QuickAccess",
+            "notificationtoasts.*"
+          ]
+        }
       }
     }
   }

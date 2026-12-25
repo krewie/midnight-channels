@@ -1,0 +1,26 @@
+/* Pop-ups as a soft pane of light with no frame, after the PlayStation BB Navigator */
+.ModalOverlayBackground {
+  background: hsl(calc(226 + var(--mc-h, 0)) calc(90% * var(--mc-s, 1)) 2% / 0.84) !important;
+  backdrop-filter: none !important;
+}
+.gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk,
+.DeckVerifiedModalDialog .DialogContent._DialogLayout,
+._6-97Z--OlVs-,
+.wAK96UVHQ2Q-,
+.JrVBIXOJ-Cs- {
+  --mc-pane: var(--mc-pane-color, hsl(calc(212 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 11% / 0.9));
+  color: #eef4ff;
+  border-color: transparent !important;
+  border-radius: 2px !important;
+  background:
+    radial-gradient(ellipse 30% 50% at 30% 50%, hsl(calc(216 + var(--mc-h, 0)) calc(88% * var(--mc-s, 1)) 38% / 0.5), transparent),
+    radial-gradient(ellipse 28% 48% at 72% 52%, hsl(calc(192 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 32% / 0.3), transparent),
+    var(--mc-pane) !important;
+  background-origin: border-box !important;
+  background-clip: border-box !important;
+  box-shadow: 0 0 18px 17px var(--mc-pane) !important;
+}
+.gamepaddialog_ModalPosition_30VHl > .gamepaddialog_GamepadDialogContent_3joNk .DialogHeader {
+  color: #fff !important;
+  text-shadow: none !important;
+}

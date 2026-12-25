@@ -1,16 +1,24 @@
 .gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > :first-child::before {
-  will-change: transform;
-  animation: mc-stars-drift 320s linear infinite;
+  will-change: transform, opacity;
+  animation: mc-stars-drift 320s linear infinite, mc-stars-shimmer 7s ease-in-out infinite;
 }
 .gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt > :first-child::after {
   will-change: transform, opacity;
-  animation: mc-stars-drift 190s linear infinite, mc-stars-twinkle 5s ease-in-out infinite alternate;
+  animation: mc-stars-drift 190s linear infinite, mc-stars-twinkle 6.5s ease-in-out infinite alternate;
 }
 @keyframes mc-stars-drift {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
+/* The bright ones flash now and then, like glitter that catches the light */
 @keyframes mc-stars-twinkle {
-  from { opacity: 0.55; }
-  to { opacity: 1; }
+  0%, 30% { opacity: 0.5; }
+  42% { opacity: 1; }
+  56%, 74% { opacity: 0.6; }
+  84% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+@keyframes mc-stars-shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.68; }
 }

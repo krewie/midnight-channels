@@ -1,0 +1,79 @@
+/* Faint soft panes on a thin line of light, after the PlayStation BB Navigator */
+.gamepaddialog_Button_1kn70.DialogButton:not(.BarButton),
+.appdetailsplaysection_MenuButton_3qDWQ,
+.controllerconfiguratorsummary_ConfigButton_1T2Rs,
+.controllerconfiguratorsummary_DirectAccessButton_QAVEl,
+.controllerconfigurator_CurrentConfigurationButton_3lO3w,
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA,
+.discussionwidget_VoteContainer_1uhQY,
+.discussionwidget_DiscussContainer_3tXYJ,
+.discussionwidget_ShareContainer_cLK_F,
+.partnereventshared_Button_3P0Tm {
+  color: var(--mc-text) !important;
+  letter-spacing: 0.035em;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(hsl(calc(214 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) 56% / 0.85), hsl(calc(214 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) 56% / 0.85)) center bottom / 100% 2px no-repeat, hsl(calc(216 + var(--mc-h, 0)) calc(72% * var(--mc-s, 1)) 34% / 0.24) !important;
+  /* the bottom strip is for the line, which fades out toward both ends; the pane above it fades on all sides */
+  -webkit-mask: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.35) 18%, #000 42%, #000 58%, rgba(0, 0, 0, 0.35) 82%, transparent) center bottom / 100% 3px no-repeat, linear-gradient(90deg, transparent, #000 12px, #000 calc(100% - 12px), transparent), linear-gradient(transparent, #000 10px, #000 calc(100% - 14px), transparent calc(100% - 3px));
+  -webkit-mask-composite: source-over, source-in;
+  mask-composite: add, intersect;
+}
+.gamepaddialog_Button_1kn70.DialogButton.Primary:not(.gpfocus) {
+  color: #fff !important;
+  background: linear-gradient(hsl(calc(200 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 74%), hsl(calc(200 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 74%)) center bottom / 100% 2px no-repeat, hsl(calc(214 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) 44% / 0.42) !important;
+}
+.gamepaddialog_Button_1kn70.DialogButton.gpfocus:not(.BarButton):not(.Destructive),
+.appdetailsplaysection_MenuButton_3qDWQ.gpfocus,
+.controllerconfiguratorsummary_ConfigButton_1T2Rs.gpfocus,
+.controllerconfiguratorsummary_DirectAccessButton_QAVEl.gpfocus,
+.controllerconfigurator_CurrentConfigurationButton_3lO3w.gpfocus,
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA.gpfocus,
+.discussionwidget_VoteContainer_1uhQY.gpfocus,
+.discussionwidget_DiscussContainer_3tXYJ.gpfocus,
+.discussionwidget_ShareContainer_cLK_F.gpfocus,
+.partnereventshared_Button_3P0Tm.gpfocus {
+  color: #fff !important;
+  background:
+    linear-gradient(90deg, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66%) 12%, #fff 40%, #fff 60%, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66%) 88%) center bottom / 100% 3px no-repeat,
+    radial-gradient(ellipse 60% 95% at 32% 60%, hsl(calc(208 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) calc(56% * var(--mc-k, 1)) / 0.55), transparent),
+    radial-gradient(ellipse 45% 85% at 85% 65%, hsl(calc(190 + var(--mc-h, 0)) calc(85% * var(--mc-s, 1)) calc(45% * var(--mc-k, 1)) / 0.3), transparent),
+    hsl(calc(216 + var(--mc-h, 0)) calc(80% * var(--mc-s, 1)) calc(40% * var(--mc-k, 1)) / 0.5) !important;
+  box-shadow: none !important;
+  text-shadow: 0 0 9px hsl(calc(200 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 84% / 0.9);
+}
+.gamepaddialog_Button_1kn70.DialogButton.gpfocus.Destructive {
+  color: #fff !important;
+  background:
+    linear-gradient(#fff, #fff) center bottom / 100% 3px no-repeat,
+    radial-gradient(ellipse 60% 95% at 32% 60%, #e0452acc, transparent),
+    #a02512a6 !important;
+  text-shadow: 0 0 9px #ffb09c;
+}
+
+/* Tabs: a line of light under the open one */
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b,
+.BasicUI .z0k0gBV8FBA-._2Kd9iR6ekFY- {
+  color: #fff !important;
+  border-color: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background:
+    linear-gradient(90deg, transparent, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 18%, #fff 42%, #fff 58%, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 82%, transparent) center bottom 0px / 100% 3px no-repeat,
+    radial-gradient(ellipse 50% 85% at 50% 100%, hsl(calc(212 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) calc(54% * var(--mc-k, 1)) / 0.4), transparent) !important;
+}
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b.gpfocus,
+.BasicUI .z0k0gBV8FBA-:focus,
+.BasicUI .z0k0gBV8FBA-.gpfocus {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background:
+    linear-gradient(90deg, transparent, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 18%, #fff 42%, #fff 58%, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 82%, transparent) center bottom 0px / 100% 3px no-repeat,
+    radial-gradient(ellipse 50% 85% at 50% 100%, hsl(calc(212 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) calc(54% * var(--mc-k, 1)) / 0.85), transparent) !important;
+}
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu {
+  color: #fff !important;
+  background:
+    linear-gradient(90deg, transparent, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 18%, #fff 42%, #fff 58%, hsl(calc(208 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 66% / 0.45) 82%, transparent) center bottom 4px / 84% 3px no-repeat,
+    radial-gradient(ellipse 50% 85% at 50% 100%, hsl(calc(212 + var(--mc-h, 0)) calc(95% * var(--mc-s, 1)) calc(54% * var(--mc-k, 1)) / 0.6), transparent), var(--mc-panel) !important;
+}

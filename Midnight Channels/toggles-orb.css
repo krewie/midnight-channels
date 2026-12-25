@@ -1,0 +1,29 @@
+/* One small light: a dark ring when off, a glowing orb when on */
+.gamepaddialog_Toggle_24G4g {
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+.gamepaddialog_Toggle_24G4g.gpfocus::after {
+  display: none !important;
+}
+.gamepaddialog_Toggle_24G4g > .gamepaddialog_ToggleRail_2JtC3 {
+  display: none !important;
+}
+.gamepaddialog_Toggle_24G4g > .gamepaddialog_ToggleSwitch_3__OD {
+  inset-inline: auto 0 !important;
+  transform: none !important;
+  margin: 4px !important;
+  width: 14px !important;
+  border: 0 !important;
+  background: radial-gradient(circle at 40% 35%, transparent, transparent) !important;
+  transition: box-shadow 0.25s ease-out !important;
+  box-shadow: inset 0 0 0 2px hsl(calc(212 + var(--mc-h, 0)) calc(40% * var(--mc-s, 1)) 60%) !important;
+}
+.gamepaddialog_Toggle_24G4g.gamepaddialog_On_3ld7T > .gamepaddialog_ToggleSwitch_3__OD {
+  background: radial-gradient(circle at 40% 35%, #fff 20%, hsl(calc(194 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 80%) 50%, hsl(calc(212 + var(--mc-h, 0)) calc(100% * var(--mc-s, 1)) 58%)) !important;
+  box-shadow: 0 0 10px 3px hsl(var(--mc-select-glow-c) / 0.95), 0 0 24px 8px hsl(var(--mc-haze-c) / 0.8) !important;
+}
+/* Settings you can't change right now */
+.gamepaddialog_Toggle_24G4g.gamepaddialog_Disabled_1pmyx > .gamepaddialog_ToggleSwitch_3__OD {
+  opacity: 0.35;
+}

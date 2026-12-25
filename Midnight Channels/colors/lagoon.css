@@ -1,10 +1,17 @@
 /* Lagoon */
 :root {
+  --mc-kn: 0.691 !important;
+  --mc-ke: 0.542 !important;
+  --mc-kd: 0.46 !important;
+  --mc-kp: 0.553 !important;
   --mc-h: -32 !important;
   --mc-s: 0.95 !important;
   --mc-haze: 42, 162, 196 !important;
+  --mc-haze-c: 193.2 64.7% 46.7% !important;
   --mc-line: 141, 233, 252 !important;
+  --mc-line-c: 190.3 94.9% 77.1% !important;
   --mc-select-glow: 55, 225, 250 !important;
+  --mc-select-glow-c: 187.7 95.1% 59.8% !important;
   --mc-tint: hue-rotate(324deg) saturate(1) brightness(1.3) !important;
   --mc-glyph: brightness(0.777) sepia(1) saturate(8.383) hue-rotate(155.3deg) brightness(0.932) drop-shadow(0 0 5px rgba(98, 226, 238, 0.55)) !important;
 }

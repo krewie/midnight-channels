@@ -1,10 +1,17 @@
 /* Aurora */
 :root {
+  --mc-kn: 0.817 !important;
+  --mc-ke: 0.665 !important;
+  --mc-kd: 0.566 !important;
+  --mc-kp: 0.585 !important;
   --mc-h: -82 !important;
   --mc-s: 0.62 !important;
   --mc-haze: 69, 169, 108 !important;
+  --mc-haze-c: 143.4 42.0% 46.7% !important;
   --mc-line: 160, 233, 185 !important;
+  --mc-line-c: 140.5 62.4% 77.1% !important;
   --mc-select-glow: 89, 216, 126 !important;
+  --mc-select-glow-c: 137.5 62.0% 59.8% !important;
   --mc-tint: hue-rotate(288deg) saturate(0.6) brightness(1.15) !important;
   --mc-glyph: brightness(0.499) sepia(1) saturate(1.619) hue-rotate(79.0deg) brightness(1.289) drop-shadow(0 0 5px rgba(134, 224, 150, 0.55)) !important;
 }

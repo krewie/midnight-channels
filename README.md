@@ -32,7 +32,7 @@ The first picture is a real screenshot, taken at 00:12. The Steam Deck pictures 
 
 You need [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) and the CSS Loader plugin.
 
-1. In Desktop Mode, download this repository and extract it.
+1. In Desktop Mode, download [the theme](https://github.com/krewie/midnight-channels/releases/latest/download/Midnight-Channels-Steam-Deck.zip) and extract it.
 2. Open Konsole in the extracted folder and run:
 
    ```bash
@@ -86,6 +86,8 @@ The clock works like the one in the PlayStation 2's menu:
 - Seven lights circle in the middle, each one lap a minute faster than the last. They all meet at 0 seconds.
 
 It also gets brighter by day and darker by night, and it changes color every month. You can change the colors, time, scene, clock, stars, speed and more in its settings.
+
+[Download the wallpaper](https://github.com/krewie/midnight-channels/releases/latest/download/Midnight-Channels-Wallpaper.zip) and extract it.
 
 **In a browser:** open `Midnight Channels Wallpaper/index.html`. Move the mouse to see the settings.
 

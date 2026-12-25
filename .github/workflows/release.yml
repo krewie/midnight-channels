@@ -1,0 +1,40 @@
+# Makes a release with two ready-to-use zips.
+# It runs by itself when a version tag is pushed, for example:
+#   git tag v2.1
+#   git push origin v2.1
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip the theme and the wallpaper
+        run: |
+          zip -r Midnight-Channels-Steam-Deck.zip "Midnight Channels"
+          zip -r Midnight-Channels-Wallpaper.zip "Midnight Channels Wallpaper"
+
+      - name: Make the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'NOTES'
+          **Steam Deck theme:** `Midnight-Channels-Steam-Deck.zip`, for CSS Loader
+
+          **Live wallpaper:** `Midnight-Channels-Wallpaper.zip`, for Wallpaper Engine or any modern browser
+
+          How to install them is in the [README](https://github.com/${{ github.repository }}#readme).
+          NOTES
+          gh release create "$GITHUB_REF_NAME" \
+            Midnight-Channels-Steam-Deck.zip \
+            Midnight-Channels-Wallpaper.zip \
+            --title "Midnight Channels ${GITHUB_REF_NAME#v}" \
+            --notes-file notes.md

@@ -5,11 +5,11 @@ A dreamy black-and-blue look inspired by early-2000s consoles: a dark sky, drift
 - **[A theme for the Steam Deck](#steam-deck-theme)**, made for [CSS Loader](https://docs.deckthemes.com/)
 - **[A live wallpaper with a glass clock](#wallpaper)**, for Wallpaper Engine or any modern browser
 
-![The wallpaper in motion](docs/wallpaper-moving.webp)
+![The wallpaper on krewie's PC, just after midnight](docs/wallpaper.jpg)
 
 ![The home screen on Steam Deck](docs/home.png)
 
-The Steam Deck pictures here are mock-ups, drawn with the theme's own files.
+The first picture is a real screenshot, taken at 00:12. The Steam Deck pictures are mock-ups, drawn with the theme's own files.
 
 # Steam Deck theme
 
@@ -77,7 +77,7 @@ Each color is a small file in `Midnight Channels/colors`. Change `--mc-h` (hue) 
 
 # Wallpaper
 
-![The wallpaper](docs/wallpaper.jpg)
+![The wallpaper in motion](docs/wallpaper-moving.webp)
 
 The clock works like the one in the PlayStation 2's menu:
 
